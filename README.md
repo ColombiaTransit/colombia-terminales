@@ -27,9 +27,21 @@ Status:
 
 `source_confidence` beoordeelt het type bron en de koppeling met de terminal, niet de actualiteit van de plattegrond. `layout_verified=0` betekent dat er nog geen gevalideerde indeling is.
 
+## Dispatchgegevens actualiseren
+
+De inventaris bevat per 1 januari 2027 57 kandidaten, waaronder 49 terminals uit tabel 20 van een ministerieel rapport uit 2020. Dit is geen actuele lijst van gehomologeerde terminals.
+
+Haal de unieke gerapporteerde terminalnamen uit het openbare Socrata-dataset op, voor een zelfgekozen periode (einddatum exclusief):
+
+```sh
+python scripts/fetch_dispatch_terminals.py --start 2026-01-01 --end 2027-01-01 > dispatch-terminals-2026.csv
+```
+
+De query geeft de bronnaam, het aantal datasetregels en de eerste en laatste rapportagedatum. Het aantal regels is niet het aantal ritten of passagiers. De uitvoer is een apart onderzoeksbestand en overschrijft de inventaris niet. Controleer aliassen en locatie voordat kandidaten worden gekoppeld. De live API-query is nog niet succesvol uitgevoerd; de scriptlogica en CSV-uitvoer zijn met een testrespons gecontroleerd.
+
 ## Vervolg
 
-1. Bouw de landelijke kandidatenlijst op vanuit officiële dispatchgegevens.
+1. Vergelijk de landelijke kandidatenlijst met actuele officiële dispatchgegevens en verifieer de actuele status.
 2. Zoek documenten en koppel de terminal aan colombia-stops.
 3. Verifieer de actuele reizigersindeling en gebruiksrechten.
 4. Digitaliseer alleen bewezen gegevens; registreer onbekende waarden als onbekend.
