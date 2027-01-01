@@ -1,4 +1,4 @@
-# Bronnencatalogus — eerste zoekronde
+# Bronnencatalogus
 
 Peildatum: 2027-01-01. Onderstaand zijn bronverwijzingen, geen lokale kopieën. De licentie voor herpublicatie van de oorspronkelijke documenten is niet vastgesteld. De daadwerkelijke tekeningen zijn nog niet gedigitaliseerd of geografisch gecontroleerd.
 
@@ -21,6 +21,22 @@ Peildatum: 2027-01-01. Onderstaand zijn bronverwijzingen, geen lokale kopieën. 
 | S15 | Bogotá alle terminals | Terminal de Transporte S.A. | onbekend | web | Officieel overzicht | [Open bron](https://www.terminaldetransporte.gov.co/terminales-de-transporte-de-bogota/) |
 | S16 | Landelijk | MinTransporte / Universidad de Antioquia (GIMEL) | 2020 | 57 (gedrukte p. 45), tabel 20 | 49 historisch erkende terminals op basis van dispatchgegevens 2018–oktober 2020 | [Open bron](https://mintransporte.gov.co/loader.php?idFile=29818&lFuncion=exposeDocument&lServicio=Tools2&lTipo=descargas&tmp=13882056e439bfebcb430546dbc23d5b&urlDeleteFunction=https%3A%2F%2Fmintransporte.gov.co%2Floader.php%3FlServicio%3DTools2%26lTipo%3Ddescargas%26lFuncion%3DdeleteTemporalFile%26tmp%3D13882056e439bfebcb430546dbc23d5b#page=57) |
 | S17 | Landelijk | SuperTransporte | 2025 | 11–12 | Regionale aanwezigheid; ook locaties met aanduiding No Hab; geen volledig register | [Open bron](https://www.supertransporte.gov.co/documentos/2026/Enero/Planeacion_30/V3_INFORME_DE_GESTION_2025_VF.pdf#page=11) |
+| S18 | Bogotá Sur | SuperTransporte | 2017 | 42 | Foto 50: informatiekaart niveaus 1 en 2; leesbaarheid niet beoordeeld | [Open bron](https://www.supertransporte.gov.co/documentos/2017/Noviembre/Planeacion_22/2/DIAGNOSTICO_INFRAESTRUCTRA_TERMINALES_2017.pdf#page=42) |
+| S19 | Manizales | SuperTransporte | 2017 | 56 | Foto 93: informatieplattegrond; leesbaarheid niet beoordeeld | [Open bron](https://www.supertransporte.gov.co/documentos/2017/Noviembre/Planeacion_22/2/DIAGNOSTICO_INFRAESTRUCTRA_TERMINALES_2017.pdf#page=56) |
+| S20 | Bogotá Sur | Terminal de Transporte S.A. | 2026 | web | Modernisering met onder meer hellingbaan en liften; historische indeling niet als actueel beschouwen | [Open bron](https://www.terminaldetransporte.gov.co/la-sede-sur-de-la-terminal-de-transporte-de-bogota-comienza-su-etapa-de-modernizacion/) |
+| S21 | Bogotá Norte | Instituto Distrital de Turismo | 2025 | 101 | Toegankelijkheidsgids; openbare voorzieningen en aansluiting TransMilenio | [Open bron](https://www.idt.gov.co/sites/default/files/2026-01/2025-12-10-version-final-guia-de-turismo-accesible-de-bogota.pdf#page=101) |
+| S22 | Medellín Sur | Terminales Medellín | 2022 + wijzigingen | 44 | Operationeel handboek; dynamische perrontoewijzing | [Open bron](https://terminalesmedellin.com/wp-content/uploads/2024/02/Manual-Operativo-TTM.pdf#page=44) |
+| S23 | Cali | Central de Transportes | 2023 | 44 | Foto's verkooppunten tweede verdieping | [Open bron](https://terminalcali.com/wp-content/uploads/2025/08/INFORME-DE-GESTION-CT-2023.pdf#page=44) |
+| S24 | Cali | Central de Transportes | 2025 | 21 | Informatievoorziening eerste verdieping | [Open bron](https://terminalcali.com/wp-content/uploads/2024/01/PLAN-DE-CONTINGENCIA-MI-TERMINAL-CALI.pdf#page=21) |
+| S25 | Barranquilla/Soledad | Terminal Metropolitana de Transportes | 2022–2023 | 23 | Historische aantallen modules, loketten, wachtzalen en vertrekperrons | [Open bron](https://www.ttbaq.com.co/wp-content/uploads/2022/PLANES/0.PLAN-ESTRATEGICO2022-2023.pdf#page=23) |
+| S26 | Bucaramanga | Terminal de Transportes de Bucaramanga | 2020 | 48 | Foto's in hygiëneprotocol; geen volledige plattegrond | [Open bron](https://terminalbucaramanga.com/sites/default/files/pro_bio_ttb_di20.pdf#page=48) |
+| S27 | Cartagena | Terminal de Transporte de Cartagena | 2007 | 4, 18 | Operationeel handboek v3; toewijzing en toegang reizigersperrons | [Open bron](https://www.terminaldecartagena.com/wp-content/uploads/2022/03/MANUAL-OPERATIVO-TTC.pdf#page=4) |
+| S28 | Pereira | Concejo de Pereira | 2019 | web | Verbeteringen 2018 aan opstapvoorzieningen op beide verdiepingen | [Open bron](https://concejopereira.gov.co/es/ieventos/ver/1457/buen-balance-de-la-terminal-de-transportes/) |
+| S29 | Montería | Terminal de Transportes de Montería | 2024-08-30 | 69 | Handboek v4; informatiepunt, horeca en operationele platformcategorieën | [Open bron](https://www.terminaldemonteria.com/files/TTM-MAN-OP-001%20%20MANUAL%20OPERATIVO%20V4.pdf#page=69) |
+| S30 | Armenia | SuperTransporte | 2017 | 83–84 | Inspectie en foto's van reizigersvoorzieningen | [Open bron](https://www.supertransporte.gov.co/documentos/2017/Noviembre/Planeacion_22/2/DIAGNOSTICO_INFRAESTRUCTRA_TERMINALES_2017.pdf#page=83) |
+| S31 | Armenia | Alcaldía de Armenia | onbekend | 116 | Voorgestelde verplaatsing; niet de huidige indeling | [Open bron](https://armenia.gov.co/wp-content/uploads/2024/02/FORMULACION_FINAL.pdf#page=116) |
+| S32 | Bogotá Norte | Terminal de Transporte S.A. | 2016 | 38 | Jaarverslag over gerealiseerde bouw | [Open bron](https://www.terminaldetransporte.gov.co/wp-content/uploads/2022/07/2016-INFORME-DE-GESTION_0.pdf#page=38) |
+| S33 | Manizales | INFI-Manizales | 2021 | 46 | Geografische situering kabelbaan; geen indoorplattegrond | [Open bron](https://infimanizales.com/wp-content/uploads/2021/09/Informe-Ejecutivo-Linea3-Cable-Aereo-Marzo2021.pdf#page=46) |
 
 ## Tweede zoekronde — landelijke kandidaten
 
