@@ -17,6 +17,9 @@ Doel is herbruikbare broninformatie voor ColombiaTransit en, na verificatie, GTF
 
 - [data/terminal_research.csv](data/terminal_research.csv): kandidaten en status per terminal.
 - [docs/sources.md](docs/sources.md): bronnencatalogus met paginaverwijzingen en landelijke onderzoeksbronnen.
+- [Onderzoeksbatch 01](docs/research/priority-01.md): de eerste tien prioriteiten (elf terminals), nieuwe kaartkandidaten en verificatievragen.
+
+Stand na batch 01: 3 concrete kaartbronnen, 14 terminals met deelinformatie en 40 nog te onderzoeken. Voor Bogotá Sur en Manizales zijn historische foto's van informatieplattegronden geïdentificeerd in een inspectierapport; de afbeeldingen zelf zijn nog niet visueel beoordeeld. Geen enkele indeling is als actueel geverifieerd.
 
 De kolom `research_id` is alleen een onderzoeksreferentie. `colombia_stop_id` blijft leeg totdat de koppeling met colombia-stops is gecontroleerd. De gemeente is een kandidaatlocatie, geen geverifieerde coördinaat.
 
