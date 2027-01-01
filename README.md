@@ -19,14 +19,17 @@ Doel is herbruikbare broninformatie voor ColombiaTransit en, na verificatie, GTF
 - [docs/sources.md](docs/sources.md): bronnencatalogus met paginaverwijzingen en landelijke onderzoeksbronnen.
 - [Onderzoeksbatch 01](docs/research/priority-01.md): de eerste tien prioriteiten (elf terminals), nieuwe kaartkandidaten en verificatievragen.
 
-Stand na batch 01: 3 concrete kaartbronnen, 14 terminals met deelinformatie en 40 nog te onderzoeken. Voor Bogotá Sur en Manizales zijn historische foto's van informatieplattegronden geïdentificeerd in een inspectierapport; de afbeeldingen zelf zijn nog niet visueel beoordeeld. Geen enkele indeling is als actueel geverifieerd.
+- [Onderzoeksbatch 02](docs/research/priority-02.md): tien volgende terminals, Cúcuta-kaartbron en de bijzondere situatie in Sincelejo.
+
+Stand na batch 02: 4 concrete kaartbronnen, 19 terminals met deelinformatie, 33 nog te onderzoeken en 1 kandidaat zonder bevestigde centrale terminal in bedrijf. Voor Bogotá Sur en Manizales zijn historische foto's van informatieplattegronden geïdentificeerd in een inspectierapport; de afbeeldingen zelf zijn nog niet visueel beoordeeld. De kaartbron van Cúcuta dateert uit 2011; ook daar is de PDF-afbeelding nog niet rechtstreeks beoordeeld. Geen enkele indeling is als actueel geverifieerd.
 
 De kolom `research_id` is alleen een onderzoeksreferentie. `colombia_stop_id` blijft leeg totdat de koppeling met colombia-stops is gecontroleerd. De gemeente is een kandidaatlocatie, geen geverifieerde coördinaat.
 
 Status:
-- `plan_found`: een concrete tekening gevonden; nog geen bevestiging van de huidige indeling.
+- `plan_found`: een concrete tekening geïdentificeerd (eventueel via een zoekindex); leesbaarheid en huidige indeling kunnen nog onbevestigd zijn.
 - `partial`: beschrijvingen of foto's beschikbaar, maar geen bevestigde plattegrond.
 - `search_pending`: verder zoeken; eventuele bron is nog niet geschikt.
+- `no_central_terminal`: betrouwbare bronnen melden dat de onderzochte centrale terminal nog niet in bedrijf is; eventuele afzonderlijke vertrekpunten apart onderzoeken.
 
 `source_confidence` beoordeelt het type bron en de koppeling met de terminal, niet de actualiteit van de plattegrond. `layout_verified=0` betekent dat er nog geen gevalideerde indeling is.
 
