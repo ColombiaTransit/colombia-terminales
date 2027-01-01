@@ -23,7 +23,9 @@ Doel is herbruikbare broninformatie voor ColombiaTransit en, na verificatie, GTF
 
 - [Onderzoeksbatch 03](docs/research/priority-03.md): tien volgende locaties, onderscheid tussen bestaande en toekomstige terminals en actualiteitscontrole Buenaventura.
 
-Stand na batch 03: 4 concrete kaartbronnen, 27 terminals met deelinformatie, 24 nog te onderzoeken en 2 kandidaten zonder bevestigde centrale terminal in bedrijf. Voor Bogotá Sur en Manizales zijn historische foto's van informatieplattegronden geïdentificeerd in een inspectierapport; de afbeeldingen zelf zijn nog niet visueel beoordeeld. De kaartbron van Cúcuta dateert uit 2011; ook daar is de PDF-afbeelding nog niet rechtstreeks beoordeeld. Geen enkele indeling is als actueel geverifieerd.
+- [Onderzoeksbatch 04](docs/research/priority-04.md): Aguachica tot Garzón; historische foto's, operationele beschrijvingen en actuele onzekerheid in Arauca.
+
+Stand na batch 04: 4 concrete kaartbronnen, 36 terminals met deelinformatie, 15 nog te onderzoeken en 2 kandidaten zonder bevestigde centrale terminal in bedrijf. Voor Bogotá Sur en Manizales zijn historische foto's van informatieplattegronden geïdentificeerd in een inspectierapport; de afbeeldingen zelf zijn nog niet visueel beoordeeld. De kaartbron van Cúcuta dateert uit 2011; ook daar is de PDF-afbeelding nog niet rechtstreeks beoordeeld. Geen enkele indeling is als actueel geverifieerd.
 
 De kolom `research_id` is alleen een onderzoeksreferentie. `colombia_stop_id` blijft leeg totdat de koppeling met colombia-stops is gecontroleerd. De gemeente is een kandidaatlocatie, geen geverifieerde coördinaat.
 
