@@ -25,7 +25,9 @@ Doel is herbruikbare broninformatie voor ColombiaTransit en, na verificatie, GTF
 
 - [Onderzoeksbatch 04](docs/research/priority-04.md): Aguachica tot Garzón; historische foto's, operationele beschrijvingen en actuele onzekerheid in Arauca.
 
-Stand na batch 04: 4 concrete kaartbronnen, 36 terminals met deelinformatie, 15 nog te onderzoeken en 2 kandidaten zonder bevestigde centrale terminal in bedrijf. Voor Bogotá Sur en Manizales zijn historische foto's van informatieplattegronden geïdentificeerd in een inspectierapport; de afbeeldingen zelf zijn nog niet visueel beoordeeld. De kaartbron van Cúcuta dateert uit 2011; ook daar is de PDF-afbeelding nog niet rechtstreeks beoordeeld. Geen enkele indeling is als actueel geverifieerd.
+- [Onderzoeksbatch 05](docs/research/priority-05.md): laatste vijftien kandidaten; Melgar-kaartbron en vier onopgeloste locaties.
+
+Stand na batch 05: alle 57 kandidaten hebben een eerste openbare zoekronde gehad, inclusief vervolgonderzoek voor Arauca en Quibdó. 5 concrete kaartbronnen, 46 terminals met deelinformatie, 4 nog onopgeloste kandidaten en 2 kandidaten zonder bevestigde centrale terminal in bedrijf. De Melgar-kaart uit 2020 is visueel bekeken, maar de kleine legenda is niet voldoende leesbaar. Voor Bogotá Sur en Manizales zijn historische foto's van informatieplattegronden geïdentificeerd in een inspectierapport; de afbeeldingen zelf zijn nog niet visueel beoordeeld. De kaartbron van Cúcuta dateert uit 2011; ook daar is de PDF-afbeelding nog niet rechtstreeks beoordeeld. Geen enkele indeling is als actueel geverifieerd.
 
 De kolom `research_id` is alleen een onderzoeksreferentie. `colombia_stop_id` blijft leeg totdat de koppeling met colombia-stops is gecontroleerd. De gemeente is een kandidaatlocatie, geen geverifieerde coördinaat.
 
@@ -51,8 +53,8 @@ De query geeft de bronnaam, het aantal datasetregels en de eerste en laatste rap
 
 ## Vervolg
 
-1. Vergelijk de landelijke kandidatenlijst met actuele officiële dispatchgegevens en verifieer de actuele status.
-2. Zoek documenten en koppel de terminal aan colombia-stops.
+1. Vergelijk de landelijke kandidatenlijst met actuele officiële dispatchgegevens en verifieer de actuele status, in het bijzonder Arauca, Necoclí, Quibdó en Turbo.
+2. Vraag eerst actuele, openbare reizigersplattegronden of revisietekeningen op voor de vijf kaartkandidaten; controleer daarna de koppeling met colombia-stops.
 3. Verifieer de actuele reizigersindeling en gebruiksrechten.
 4. Digitaliseer alleen bewezen gegevens; registreer onbekende waarden als onbekend.
 5. Valideer de GTFS-structuur en test overstappen voordat gegevens worden gepubliceerd.
