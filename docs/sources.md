@@ -19,6 +19,16 @@ Peildatum: 2027-01-01. Onderstaand zijn bronverwijzingen, geen lokale kopieën. 
 | S13 | Cartagena | Universidad de Pamplona | 2015 | 46 | Historisch ontwerp; huidige locatie niet bevestigd | [Open bron](https://repositoriodspace.unipamplona.edu.co/jspui/bitstream/20.500.12744/323/1/S%C3%A1nchez_2015_TG.pdf#page=46) |
 | S14 | Barranquilla Norte (ontwerp) | Universidad del Norte | 2023 | 56 | Ontwerp nieuwe locatie; niet voor bestaande terminal in Soledad | [Open bron](https://manglar.uninorte.edu.co/bitstream/handle/10584/12812/PROYECTO_TERMINAL_TRANSPORTE.pdf?isAllowed=y&sequence=3#page=56) |
 | S15 | Bogotá alle terminals | Terminal de Transporte S.A. | onbekend | web | Officieel overzicht | [Open bron](https://www.terminaldetransporte.gov.co/terminales-de-transporte-de-bogota/) |
+| S16 | Landelijk | MinTransporte / Universidad de Antioquia (GIMEL) | 2020 | 57 (gedrukte p. 45), tabel 20 | 49 historisch erkende terminals op basis van dispatchgegevens 2018–oktober 2020 | [Open bron](https://mintransporte.gov.co/loader.php?idFile=29818&lFuncion=exposeDocument&lServicio=Tools2&lTipo=descargas&tmp=13882056e439bfebcb430546dbc23d5b&urlDeleteFunction=https%3A%2F%2Fmintransporte.gov.co%2Floader.php%3FlServicio%3DTools2%26lTipo%3Ddescargas%26lFuncion%3DdeleteTemporalFile%26tmp%3D13882056e439bfebcb430546dbc23d5b#page=57) |
+| S17 | Landelijk | SuperTransporte | 2025 | 11–12 | Regionale aanwezigheid; ook locaties met aanduiding No Hab; geen volledig register | [Open bron](https://www.supertransporte.gov.co/documentos/2026/Enero/Planeacion_30/V3_INFORME_DE_GESTION_2025_VF.pdf#page=11) |
+
+## Tweede zoekronde — landelijke kandidaten
+
+De lijst uit tabel 20 is volledig als historische startlijst opgenomen (49 terminals, waaronder 3 locaties in Bogotá en 2 in Medellín). De bron uit 2025 voegt zeven kandidaten toe die niet in tabel 20 staan: Arauca, Barrancabermeja, Necoclí, Riohacha, Sincelejo, Turbo en Yopal. Garagoa is reeds apart gevonden via SECOP. Totaal 57 unieke onderzoekskandidaten, niet 57 erkende terminals.
+
+Het jaarverslag 2025 (p. 31) noemt 52 erkende en 60 niet-erkende terminals als beoogde regionale dekking. Dat is geen namenlijst en kan niet worden gebruikt om de huidige erkenningsstatus per terminal vast te stellen.
+
+De recente Socrata-dispatchquery was via de zoekinterface niet beschikbaar. De historische lijst en regionale aanwezigheid zijn daarom de voorlopige basis; actuele dispatchnamen worden apart opgehaald. Ontwerptekeningen voor de verplaatsing van Riohacha of nieuwe projecten zijn geen bewijs van de huidige indeling.
 
 ## Landelijk vervolgonderzoek
 
