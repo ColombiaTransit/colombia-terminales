@@ -66,3 +66,7 @@ Manual p. 72 describes an urban bus area and service linking the terminal, centr
 5. Contribute verified OSM features from permitted sources (OSM-compatible imagery or original field observations), then construct and validate GTFS station/boarding-area/pathway records. No invented geometry, no current-photo reuse permission assumed, and no OSM editing performed.
 
 All third-party photos and document text remain at their original sources; no copies are redistributed. Links and independently written observations are research evidence, not permission to trace copyrighted material into OSM.
+
+## Geographic follow-up
+
+See the [geographic mapping review](monteria-mapping-review.md), [north-up survey map](monteria-mapping-review.svg) and [GeoJSON review layer](../../data/monteria_mapping_review.geojson) for site-specific survey candidates. These are not verified edits or pathways.

@@ -1,0 +1,786 @@
+{
+  "type": "FeatureCollection",
+  "name": "Monteria passenger mapping review — not an import",
+  "attribution": "OSM reference geometry © OpenStreetMap contributors (ODbL); survey candidates from Esri World Imagery (OSM tracing permission); registry references from ColombiaTransit. No imagery included.",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "w163848239",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -75.8678323,
+              8.7478054
+            ],
+            [
+              -75.8681253,
+              8.7496359
+            ],
+            [
+              -75.8670717,
+              8.7499421
+            ],
+            [
+              -75.8669714,
+              8.7497332
+            ],
+            [
+              -75.8666122,
+              8.7489847
+            ],
+            [
+              -75.8662309,
+              8.7481901
+            ],
+            [
+              -75.8663471,
+              8.7480654
+            ],
+            [
+              -75.8666904,
+              8.7476969
+            ],
+            [
+              -75.8674495,
+              8.7471613
+            ],
+            [
+              -75.8674692,
+              8.7473419
+            ],
+            [
+              -75.8677009,
+              8.7473156
+            ],
+            [
+              -75.8677458,
+              8.7477932
+            ],
+            [
+              -75.8678323,
+              8.7478054
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "role": "osm_reference",
+        "label": "Terminal outline",
+        "source": "OSM way 163848239; private Overpass 2027-01-01T21:20:06Z",
+        "confidence": "existing mapping",
+        "note": "Reference geometry, not a proposed edit.",
+        "export_ready": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "w548264779",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -75.8678132,
+              8.7488231
+            ],
+            [
+              -75.8675235,
+              8.7488363
+            ],
+            [
+              -75.8674672,
+              8.748208
+            ],
+            [
+              -75.8663943,
+              8.7482929
+            ],
+            [
+              -75.8663648,
+              8.7481179
+            ],
+            [
+              -75.8664265,
+              8.7481126
+            ],
+            [
+              -75.8664175,
+              8.7480496
+            ],
+            [
+              -75.8674367,
+              8.747978
+            ],
+            [
+              -75.8674448,
+              8.7480376
+            ],
+            [
+              -75.8676862,
+              8.748027
+            ],
+            [
+              -75.8677005,
+              8.7481736
+            ],
+            [
+              -75.8677488,
+              8.7481656
+            ],
+            [
+              -75.8678132,
+              8.7488231
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "role": "osm_reference",
+        "label": "Main building",
+        "source": "OSM way 548264779; private Overpass 2027-01-01T21:20:06Z",
+        "confidence": "existing mapping",
+        "note": "Reference geometry, not a proposed edit.",
+        "export_ready": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "w552281212",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -75.8678053,
+              8.7495323
+            ],
+            [
+              -75.8670168,
+              8.7495853
+            ],
+            [
+              -75.8670038,
+              8.7495138
+            ],
+            [
+              -75.8677946,
+              8.7494554
+            ],
+            [
+              -75.8678053,
+              8.7495323
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "role": "osm_reference",
+        "label": "Existing building",
+        "source": "OSM way 552281212; private Overpass 2027-01-01T21:20:06Z",
+        "confidence": "existing mapping",
+        "note": "Reference geometry, not a proposed edit.",
+        "export_ready": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "w552281214",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -75.8679469,
+              8.7492393
+            ],
+            [
+              -75.8677618,
+              8.7492499
+            ],
+            [
+              -75.8677323,
+              8.7489662
+            ],
+            [
+              -75.8679228,
+              8.748953
+            ],
+            [
+              -75.8679469,
+              8.7492393
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "role": "osm_reference",
+        "label": "Existing building",
+        "source": "OSM way 552281214; private Overpass 2027-01-01T21:20:06Z",
+        "confidence": "existing mapping",
+        "note": "Reference geometry, not a proposed edit.",
+        "export_ready": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "w552281216",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -75.8677074,
+              8.7491397
+            ],
+            [
+              -75.8677047,
+              8.7490946
+            ],
+            [
+              -75.8667874,
+              8.749153
+            ],
+            [
+              -75.8667847,
+              8.749206
+            ],
+            [
+              -75.8677074,
+              8.7491397
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "role": "osm_reference",
+        "label": "Existing building",
+        "source": "OSM way 552281216; private Overpass 2027-01-01T21:20:06Z",
+        "confidence": "existing mapping",
+        "note": "Reference geometry, not a proposed edit.",
+        "export_ready": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "w552281218",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -75.8676803,
+              8.7490596
+            ],
+            [
+              -75.8676723,
+              8.7489138
+            ],
+            [
+              -75.8673719,
+              8.748927
+            ],
+            [
+              -75.8673799,
+              8.7490781
+            ],
+            [
+              -75.8676803,
+              8.7490596
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "role": "osm_reference",
+        "label": "Existing building",
+        "source": "OSM way 552281218; private Overpass 2027-01-01T21:20:06Z",
+        "confidence": "existing mapping",
+        "note": "Reference geometry, not a proposed edit.",
+        "export_ready": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "w552281220",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -75.8673019,
+              8.7489735
+            ],
+            [
+              -75.8672965,
+              8.7488887
+            ],
+            [
+              -75.8667922,
+              8.7489258
+            ],
+            [
+              -75.8667949,
+              8.749008
+            ],
+            [
+              -75.8673019,
+              8.7489735
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "role": "osm_reference",
+        "label": "Existing building",
+        "source": "OSM way 552281220; private Overpass 2027-01-01T21:20:06Z",
+        "confidence": "existing mapping",
+        "note": "Reference geometry, not a proposed edit.",
+        "export_ready": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "w552281222",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -75.8677468,
+              8.7477968
+            ],
+            [
+              -75.8676395,
+              8.7478047
+            ],
+            [
+              -75.8676073,
+              8.7473541
+            ],
+            [
+              -75.8677146,
+              8.7473567
+            ],
+            [
+              -75.8677468,
+              8.7477968
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "role": "osm_reference",
+        "label": "Existing building",
+        "source": "OSM way 552281222; private Overpass 2027-01-01T21:20:06Z",
+        "confidence": "existing mapping",
+        "note": "Reference geometry, not a proposed edit.",
+        "export_ready": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "w1026477195",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -75.8678099,
+            8.7474676
+          ],
+          [
+            -75.8678413,
+            8.7474681
+          ],
+          [
+            -75.8678723,
+            8.7476653
+          ],
+          [
+            -75.8680554,
+            8.7476404
+          ],
+          [
+            -75.8680267,
+            8.7474383
+          ],
+          [
+            -75.8680492,
+            8.7474362
+          ]
+        ]
+      },
+      "properties": {
+        "role": "osm_reference",
+        "label": "Existing footway",
+        "source": "OSM way 1026477195; private Overpass 2027-01-01T21:20:06Z",
+        "confidence": "existing mapping",
+        "note": "Reference geometry, not a proposed edit.",
+        "export_ready": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "w1026477196",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -75.8680492,
+            8.7474362
+          ],
+          [
+            -75.8680616,
+            8.7476097
+          ],
+          [
+            -75.8680395,
+            8.7476115
+          ],
+          [
+            -75.8680169,
+            8.7474226
+          ],
+          [
+            -75.8680081,
+            8.7474082
+          ],
+          [
+            -75.8679629,
+            8.7473934
+          ]
+        ]
+      },
+      "properties": {
+        "role": "osm_reference",
+        "label": "Existing footway",
+        "source": "OSM way 1026477196; private Overpass 2027-01-01T21:20:06Z",
+        "confidence": "existing mapping",
+        "note": "Reference geometry, not a proposed edit.",
+        "export_ready": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "w1026477197",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -75.8678769,
+            8.7474155
+          ],
+          [
+            -75.8678404,
+            8.7474458
+          ],
+          [
+            -75.867836,
+            8.7474593
+          ],
+          [
+            -75.867863,
+            8.7476364
+          ],
+          [
+            -75.8678333,
+            8.747639
+          ],
+          [
+            -75.8678099,
+            8.7474676
+          ]
+        ]
+      },
+      "properties": {
+        "role": "osm_reference",
+        "label": "Existing footway",
+        "source": "OSM way 1026477197; private Overpass 2027-01-01T21:20:06Z",
+        "confidence": "existing mapping",
+        "note": "Reference geometry, not a proposed edit.",
+        "export_ready": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "P029",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.86795126561644,
+          8.748114079831495
+        ]
+      },
+      "properties": {
+        "role": "registry_reference",
+        "label": "P029 urban stop",
+        "source": "gtfs-monteria v2026.12.22-1",
+        "confidence": "source coordinate",
+        "note": "Coordinates retained as supplied; no survey claim.",
+        "export_ready": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "P228",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.86801463157279,
+          8.747436581410703
+        ]
+      },
+      "properties": {
+        "role": "registry_reference",
+        "label": "P228 urban stop",
+        "source": "gtfs-monteria v2026.12.22-1",
+        "confidence": "source coordinate",
+        "note": "Coordinates retained as supplied; no survey claim.",
+        "export_ready": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "CO002236",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.8676178,
+          8.7483364
+        ]
+      },
+      "properties": {
+        "role": "registry_reference",
+        "label": "CO002236 legacy stop",
+        "source": "colombia-stops legacy unverified",
+        "confidence": "source coordinate",
+        "note": "Coordinates retained as supplied; no survey claim.",
+        "export_ready": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "shelter-p029",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.867913,
+          8.748082
+        ]
+      },
+      "properties": {
+        "role": "survey_candidate",
+        "label": "Roadside shelter candidate",
+        "source": "Esri World Imagery z19, accessed 2027-01-02; operator gallery/manual where noted",
+        "confidence": "high physical / medium functional",
+        "note": "Small roof adjacent to P029 and west frontage; v2 p63 names exterior stop by Calle 41 pedestrian access. Verify shelter use and direction.",
+        "export_ready": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "west-frontage",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -75.867856,
+            8.748178
+          ],
+          [
+            -75.867816,
+            8.748085
+          ],
+          [
+            -75.867781,
+            8.747979
+          ]
+        ]
+      },
+      "properties": {
+        "role": "survey_candidate",
+        "label": "West frontage survey stretch",
+        "source": "Esri World Imagery z19, accessed 2027-01-02; operator gallery/manual where noted",
+        "confidence": "medium",
+        "note": "Visible pedestrian frontage near P029; investigate actual public entrance and crossing. Not a mapped pathway.",
+        "export_ready": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "taxi-frontage",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -75.867776,
+            8.74812
+          ],
+          [
+            -75.867765,
+            8.748011
+          ],
+          [
+            -75.867722,
+            8.747947
+          ],
+          [
+            -75.867594,
+            8.747921
+          ],
+          [
+            -75.867494,
+            8.747931
+          ]
+        ]
+      },
+      "properties": {
+        "role": "survey_candidate",
+        "label": "Taxi rank search area",
+        "source": "Esri World Imagery z19, accessed 2027-01-02; operator gallery/manual where noted",
+        "confidence": "medium",
+        "note": "Yellow vehicles in apparent queue along southwest facade; official taxi photo and v4 p71 corroborate taxi function. Extent/start/end unverified.",
+        "export_ready": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "frontage-crossing",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.866647,
+          8.747966
+        ]
+      },
+      "properties": {
+        "role": "survey_candidate",
+        "label": "Marked frontage crossing candidate",
+        "source": "Esri World Imagery z19, accessed 2027-01-02; operator gallery/manual where noted",
+        "confidence": "medium",
+        "note": "Parallel pale stripes visible at southeast frontage. Survey crossing and connections; not a verified crossing.",
+        "export_ready": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "south-boarding-zone",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -75.867438,
+            8.748263
+          ],
+          [
+            -75.866424,
+            8.748334
+          ]
+        ]
+      },
+      "properties": {
+        "role": "survey_candidate",
+        "label": "South-wing boarding survey stretch",
+        "source": "Esri World Imagery z19, accessed 2027-01-02; operator gallery/manual where noted",
+        "confidence": "medium",
+        "note": "Court-facing side of main building with marked bays; photo of boarding area supports function, but no gate numbering or precise walkway.",
+        "export_ready": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "west-boarding-zone",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -75.867459,
+            8.748788
+          ],
+          [
+            -75.867417,
+            8.748332
+          ]
+        ]
+      },
+      "properties": {
+        "role": "survey_candidate",
+        "label": "West-wing boarding survey stretch",
+        "source": "Esri World Imagery z19, accessed 2027-01-02; operator gallery/manual where noted",
+        "confidence": "medium",
+        "note": "Court-facing edge beside parked coaches; roof and bays visible; no bay numbering or precise walkway.",
+        "export_ready": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "arrival-north-zone",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -75.867768,
+            8.749509
+          ],
+          [
+            -75.867012,
+            8.749548
+          ]
+        ]
+      },
+      "properties": {
+        "role": "survey_candidate",
+        "label": "Northern canopy survey stretch",
+        "source": "Esri World Imagery z19, accessed 2027-01-02; operator gallery/manual where noted",
+        "confidence": "low functional",
+        "note": "Existing roof w552281212; landscaped strip beside canopy resembles arrival photo series. Arrival location not uniquely established.",
+        "export_ready": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "arrival-middle-zone",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -75.867685,
+            8.749114
+          ],
+          [
+            -75.866794,
+            8.749167
+          ]
+        ]
+      },
+      "properties": {
+        "role": "survey_candidate",
+        "label": "Middle canopy survey stretch",
+        "source": "Esri World Imagery z19, accessed 2027-01-02; operator gallery/manual where noted",
+        "confidence": "low functional",
+        "note": "Existing roof w552281216; parallel canopy beside landscaped area is another plausible arrival candidate. Mutually competing location hypotheses.",
+        "export_ready": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "unclassified-canopy",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.867049,
+          8.748947
+        ]
+      },
+      "properties": {
+        "role": "survey_candidate",
+        "label": "Unclassified covered bay",
+        "source": "Esri World Imagery z19, accessed 2027-01-02; operator gallery/manual where noted",
+        "confidence": "high physical / low functional",
+        "note": "Existing w552281220 has adjacent buses in imagery. Do not equate to reserve/boarding/arrival without verification.",
+        "export_ready": false
+      }
+    }
+  ]
+}
