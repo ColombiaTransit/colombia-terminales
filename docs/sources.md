@@ -156,6 +156,17 @@ Peildatum: 2027-01-01. Onderstaand zijn bronverwijzingen, geen lokale kopieën. 
 | S150 | Arauca | Meridiano70 | 2026-11-05 | web | Onafhankelijke berichtgeving over vertrek Asotrasmar; geen bevestiging van hervatting | [Open bron](https://meridiano70.co/2026/11/05/desalojo-asotransmar-arauca/) |
 | S151 | Quibdó | SuperTransporte | 2026 (feit 2022) | 9 | Historische locatieaanduiding Terminal Cabi; geen bewijs van actuele exploitatie | [Open bron](https://www.supertransporte.gov.co/documentos/2026/Septiembre/Notificaciones_16/10811.pdf#page=9) |
 | S152 | Quibdó | Revista Chocó | 2025 | web | Zoekindex signaleert mogelijk sluitingsrisico; artikel zelf niet toegankelijk; niet als bewezen sluiting gebruiken | [Open bron](https://revistachoco.com.co/regional/quibdo-en-alerta-cierre-inminente-de-la-terminal-de-transporte-deja-a-la-ciudad-sin-conexion/2025/) |
+| S153 | Colombia (landelijk) | Portal Nacional de Datos Abiertos | 2025/2026 | API | Live Socrata-query 2027-01-02; 51 namen in beide jaargangen; 2026 tot 7 april | [Open bron](https://www.datos.gov.co/Transporte/Operaci-n-de-pasajeros-y-despacho-de-veh-culos-en-/eh75-8ah6) |
+| S154 | Cartagena Norte | Terminal de Transporte de Cartagena | 2020 | web | Operator identificeert aparte satellietterminal in Tierra Baja, Serena del Mar | [Open bron](https://www.terminaldecartagena.com/terminal-norte/) |
+| S155 | Cartagena Norte | El Universal | 2020-10-19 | web | Historische bouwbeschrijving: 18 loketten, opstap/uitstap en taxivoorzieningen | [Open bron](https://www.eluniversal.com.co/economica/2020/10/19/terminal-satelite-norte-iniciara-operaciones-desde-diciembre/?outputType=amp) |
+| S156 | Cartagena Norte | Caracol Radio | 2022-11-21 | web | Meldt ingebruikname terminal; datum verschilt van operatorhistorie; reizigersvoorzieningen | [Open bron](https://caracol.com.co/2022/11/21/nueva-terminal-del-norte-en-cartagena-entrara-en-funcionamiento/?outputType=amp) |
+| S157 | Planeta Rica | Rápido Ochoa | onbekend | web | Vervoerder noemt Terminal OZ, Barrio San Martín, loket 3 | [Open bron](https://www.rapidoochoa.com.co/agencias/) |
+| S158 | Yarumal | CITRAYAR | onbekend | web | Operatorhistorie: in gebruik 2019, volgens operator homologatie 2021 | [Open bron](https://citrayar.com/?page_id=559) |
+| S159 | Yarumal | CITRAYAR | onbekend | web | Lokettendirectory en vervoerbedrijven | [Open bron](https://citrayar.com/?page_id=103) |
+| S160 | Yarumal | CITRAYAR | onbekend | web | Operator noemt voorziening voor overstap op stadsbussen | [Open bron](https://citrayar.com/?page_id=105) |
+| S161 | Yarumal | Alcaldía de Yarumal | 2019 | 4–5 | Bouw CITRAYAR gereed; detailontwerpen CONVIN-008-2017; bouwbeschrijving | [Open bron](https://yarumal.gov.co/storage/transparencia/2019/2019-secretaria-de-planeacion-y-desarrollo-territorial-1739641364.pdf#page=5) |
+| S162 | Yarumal | Alcaldía de Yarumal | 2019 | 10 | Nieuwe terminal ten zuiden van centrum, vijf loketten bij ingebruikname | [Open bron](https://www.yarumal.gov.co/storage/transparencia/2019/2019-informe-rendicion-de-cuentas-1739817132.pdf#page=10) |
+| S163 | Yarumal | Cootrayal | onbekend | web | Vervoerder bevestigt CITRAYAR adres Avenida Semisiones en loket 117 | [Open bron](https://cootrayal.com/contactenos/) |
 
 ## Tweede zoekronde — landelijke kandidaten
 
