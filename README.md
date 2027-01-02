@@ -65,11 +65,11 @@ The private Overpass server was audited against all 60 terminal candidates. See 
 
 ## Terminal authorization, 2 January 2027
 
-A SuperTransporte report covering the period through 10 March 2025 lists 31 of the 60 candidates with an authorization status: 27 `Habilitada`, 4 `No Habilitada`. See [report](docs/research/terminal-authorization.md) and [data](data/terminal_authorization.csv). The list is neither complete nor current; no research statuses were changed.
+A SuperTransporte report covering the period through 10 March 2025 lists 31 of the 60 candidates with an authorization status: 27 `Habilitada`, 4 `No Habilitada`. See [report](docs/research/terminal-authorization.md) and [data](data/terminal_authorization.csv). All rows were checked visually against the PDF. The list is neither complete nor current; no research statuses were changed.
 
 ## Ticket counters, 2 January 2027
 
-[Counter locations](docs/research/counter-locations.md) and [data](data/counter_locations.csv) record 103 unverified rows with carrier counters or levels for Montería, Santa Marta, Pereira, Villavicencio and Armenia. All come from secondary directories dated 2022–2024 or undated. Source catalogue now runs through S210.
+[Counter locations](docs/research/counter-locations.md) and [data](data/counter_locations.csv) record 142 rows with carrier counters, offices, modules or levels for 22 terminals: 46 published by carriers, 95 from unverified secondary directories and 1 conflicting. No terminal operator has confirmed them. Source catalogue now runs through S216.
 
 ## Refreshing dispatch data
 

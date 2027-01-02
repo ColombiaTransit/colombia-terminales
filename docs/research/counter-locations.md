@@ -2,15 +2,33 @@
 
 Review date: 2027-01-02. Data: [`data/counter_locations.csv`](../../data/counter_locations.csv), one row per carrier and counter or level.
 
-| Terminal | Rows | Source | Source date | Content |
-|---|---:|---|---|---|
-| Montería | 27 | S202 | 2022-01-23 | Counter numbers |
-| Santa Marta | 39 | S203 | 2024-03-07 | Counter numbers |
-| Pereira | 33 | S204 | 2023-01-13 | Level; one counter number |
-| Villavicencio | 1 | S205 | about 2022-01 | One counter range |
-| Armenia | 3 | S206, S207 | unknown | Three counter numbers |
+## Result
 
-All rows are `secondary_unverified`. They come from commercial directories, not from terminal operators. They are leads for verification and must not be published as current wayfinding information. Counter numbers do not identify boarding platforms or coordinates. An empty `level` or `counter` means that the source gives no value; levels were not inferred from counter numbers. Transportes Viterbo appears on the Pereira page without a level and is omitted.
+142 rows for 22 terminals:
+
+| Evidence status | Rows | Meaning |
+|---|---:|---|
+| `carrier_published` | 46 | Stated by a carrier on its own website, accessed on 2027-01-02 |
+| `secondary_unverified` | 95 | Commercial directory only |
+| `conflicting` | 1 | Directory contradicted by the carrier |
+
+No terminal operator has confirmed any row. Carrier pages are mostly undated and may be outdated, so none of the rows should be published as current wayfinding information.
+
+## Verification of the first batch
+
+- The BuscoBus pages for Montería, Santa Marta and Pereira (S202–S204) were read a second time. All recorded counters and levels match the source text.
+- **Confirmed by a carrier site:** Berlinas del Fonce in Santa Marta (106); Expreso Brasilia (218, floor 2), Flota Magdalena (floor 2), Velotax (floor 1) and Colectivos del Café (floor 1) in Pereira; Velotax in Armenia (25); Flota La Macarena in Villavicencio (102/104, search index only).
+- **Conflict:** the directory gives counter 5 for Rápido Ochoa in Montería, while the carrier gives 4 and 5B (S211).
+- **Correction:** Flota La Macarena was recorded as the range 102-104. The carrier writes 102/104, so counter 103 must not be assumed.
+- **Unresolved:** Expreso Brasilia in Montería is 4 B in the directory and Local 4 in the carrier directory.
+
+## Reading the data
+
+- `unit_type` keeps the source term: `taquilla` (ticket counter), `local` (commercial unit) or `oficina` (office). Offices and commercial units are not necessarily ticket counters.
+- Velotax rows come from its parcel-agency page (S213). Passenger sales at those counters are not confirmed.
+- Empty fields mean that the source gives no value. Levels were not inferred from counter numbers.
+- Counter numbers do not identify boarding platforms or coordinates.
+- Transportes Viterbo appears on the Pereira page without a level and is omitted.
 
 ## Other findings
 
