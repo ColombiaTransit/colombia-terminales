@@ -47,6 +47,10 @@ Status:
 
 `source_confidence` beoordeelt het type bron en de koppeling met de terminal, niet de actualiteit van de plattegrond. `layout_verified=0` betekent dat er nog geen gevalideerde indeling is.
 
+## Verificatie kaartbronnen 2 januari 2027
+
+Zie [kaartreview](docs/research/plan-review.md), [beoordeling per kaart](data/plan_review.csv) en [beschrijvende openbare zones](data/public_zone_candidates.csv). De kaartfoto’s van Bogotá Sur en Manizales zijn visueel bevestigd, maar onvoldoende leesbaar voor digitalisering. Actuele stand: **60 kandidaten: 7 plan_found, 47 partial, 4 search_pending, 2 no_central_terminal**. Vier kaartkandidaten zijn rechtstreeks visueel beoordeeld; drie blijven alleen via indexinformatie bekend. Geen enkele indeling is geverifieerd; geen GTFS-export.
+
 ## Dispatchgegevens actualiseren
 
 De eerste zoekronde bevatte 57 kandidaten, waaronder 49 terminals uit tabel 20 van een ministerieel rapport uit 2020; per 2 januari zijn er 60. Dit is geen actuele lijst van gehomologeerde terminals.
@@ -62,7 +66,7 @@ De query geeft de bronnaam, het aantal datasetregels en de eerste en laatste rap
 ## Vervolg
 
 1. Herhaal de dispatchvergelijking bij bronupdates en verifieer de actuele status van de negen niet-gerapporteerde kandidaten; in het bijzonder Arauca, Necoclí, Quibdó en Turbo.
-2. Vraag eerst actuele, openbare reizigersplattegronden of revisietekeningen op voor de vijf kaartkandidaten; controleer daarna de koppeling met colombia-stops.
+2. Vraag eerst actuele, openbare reizigersplattegronden of revisietekeningen op voor de zeven kaartkandidaten; controleer daarna de koppeling met colombia-stops.
 3. Verifieer de actuele reizigersindeling en gebruiksrechten.
 4. Digitaliseer alleen bewezen gegevens; registreer onbekende waarden als onbekend.
 5. Valideer de GTFS-structuur en test overstappen voordat gegevens worden gepubliceerd.
