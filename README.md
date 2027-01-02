@@ -49,7 +49,11 @@ Status:
 
 ## Verificatie kaartbronnen 2 januari 2027
 
-Zie [kaartreview](docs/research/plan-review.md), [beoordeling per kaart](data/plan_review.csv) en [beschrijvende openbare zones](data/public_zone_candidates.csv). De kaartfoto’s van Bogotá Sur en Manizales zijn visueel bevestigd, maar onvoldoende leesbaar voor digitalisering. Actuele stand: **60 kandidaten: 7 plan_found, 47 partial, 4 search_pending, 2 no_central_terminal**. Vier kaartkandidaten zijn rechtstreeks visueel beoordeeld; drie blijven alleen via indexinformatie bekend. Geen enkele indeling is geverifieerd; geen GTFS-export.
+Zie [kaartreview](docs/research/plan-review.md), [beoordeling per kaart](data/plan_review.csv) en [beschrijvende openbare zones](data/public_zone_candidates.csv). De kaartfoto’s van Bogotá Sur en Manizales zijn visueel bevestigd, maar onvoldoende leesbaar voor digitalisering. Stand vóór vervolgonderzoek: **60 kandidaten: 7 plan_found, 47 partial, 4 search_pending, 2 no_central_terminal**. Vier kaartkandidaten zijn rechtstreeks visueel beoordeeld; drie blijven alleen via indexinformatie bekend. Geen enkele indeling is geverifieerd; geen GTFS-export.
+
+## Vervolgonderzoek 47 terminals
+
+De volledige groep van 47 `partial` kandidaten is in één batch opnieuw doorzocht met twee sets van twee zoekopdrachten per terminal en aanvullende gerichte zoekopdrachten voor 18 terminals. Zie [batchverslag](docs/research/remaining-47.md) en [resultaten per terminal](data/remaining_47_review.csv). Cali heeft nu drie rechtstreeks visueel beoordeelde historische bouwlaagtekeningen. Nieuwe stand: **60 kandidaten, 8 plan_found, 46 partial, 4 search_pending, 2 no_central_terminal; 183 bronnen**. Geen wijzigingen in stopkoppelingen of layout_verified.
 
 ## Dispatchgegevens actualiseren
 
@@ -66,7 +70,7 @@ De query geeft de bronnaam, het aantal datasetregels en de eerste en laatste rap
 ## Vervolg
 
 1. Herhaal de dispatchvergelijking bij bronupdates en verifieer de actuele status van de negen niet-gerapporteerde kandidaten; in het bijzonder Arauca, Necoclí, Quibdó en Turbo.
-2. Vraag eerst actuele, openbare reizigersplattegronden of revisietekeningen op voor de zeven kaartkandidaten; controleer daarna de koppeling met colombia-stops.
+2. Vraag eerst actuele, openbare reizigersplattegronden of revisietekeningen op voor de acht kaartkandidaten; controleer daarna de koppeling met colombia-stops.
 3. Verifieer de actuele reizigersindeling en gebruiksrechten.
 4. Digitaliseer alleen bewezen gegevens; registreer onbekende waarden als onbekend.
 5. Valideer de GTFS-structuur en test overstappen voordat gegevens worden gepubliceerd.
