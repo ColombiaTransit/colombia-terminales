@@ -1,24 +1,24 @@
-# Vervolgonderzoek overige 47 terminals — 2 januari 2027
+# Follow-up research on remaining 47 terminals — 2 January 2027
 
-Alle 47 kandidaten die na PR #9 de status partial hadden, zijn gezamenlijk doorzocht. Twee sets zoekopdrachten per kandidaat (vier zoekopdrachten), aangevuld met gerichtere zoekopdrachten voor 18 terminals. De openbare index doorzocht Spaanse termen voor kaarten, plattegronden, architectuurtekeningen en reizigersdirectoria. Veel resultaten verwijzen naar wegenkaarten, niet gerealiseerde ontwerpen, andere locaties of slechts commerciële directories. Een zoekronde is geen garantie dat elders geen kaart beschikbaar is.
+All 47 candidates with partial status after PR #9 were searched together. Two sets of queries per candidate (four queries), supplemented with more targeted queries for 18 terminals. The public index was searched using Spanish terms for maps, floor plans, architectural drawings and passenger directories. Many results refer to road maps, unbuilt designs, other locations or only commercial directories. A search round does not guarantee that no map is available elsewhere.
 
-## Nieuwe kaart
+## New map
 
-Cali: S169, Universidad del Valle, juli 2015, PGIRS, gedrukte pagina's 39–41 (PDF 42–44), illustraties 9–11. De drie PDF-pagina's zijn rechtstreeks geopend, gerenderd en visueel beoordeeld. De bouwlagen zijn herkenbaar, maar de kaart is historisch en toont afvalinzamelinformatie; deze routes zijn geen normale reizigersroutes. Geen geometrie, exacte perrons of verbindingen overgenomen. Stopkandidaat CO001591 blijft onbevestigd.
+Cali: S169, Universidad del Valle, July 2015, PGIRS, printed pages 39–41 (PDF 42–44), illustrations 9–11. The three PDF pages were directly opened, rendered and visually assessed. Floor levels are recognizable, but the map is historical and shows waste collection information; these routes are not normal passenger routes. No geometry, exact platforms or connections adopted. Stop candidate CO001591 remains unconfirmed.
 
-## Verdere bevindingen
+## Further findings
 
-- Bucaramanga: S170–S172 bevestigen vier modules, een informatiecentrum in module 3 en een officiële vervoerdersdirectory. De kolom PTA is niet bewezen een perronnummer.
-- Barranquilla/Soledad: S173 bevestigt de vier openbare wachtzones; geen actuele geometrie.
-- Bogotá Norte: S164 beschrijft één bouwlaag. De kaartfoto in de toegankelijkheidsgids p.106 hoort bij Salitre, niet Norte; toegevoegd als S179 voor Salitre (indexbeschrijving, geen directe beeldcontrole).
-- Chiquinquirá en Pasto: officiële vervoerdersdirectoria; geen perrongeometrie.
-- Tuluá: jaarverslag 2019 noemt loketaankopen in de nieuwe terminal; huidige toewijzing niet bevestigd.
-- Tunja: huidige terminal is Juana Velasco de Gallo; noord- en zuid-satellietontwerpen niet gebruiken.
-- Sogamoso, Aguachica, Valledupar en Medellín Sur: aanvullende openbare beschrijvingen zonder bruikbare kaart.
+- Bucaramanga: S170–S172 confirm four modules, information centre in module 3 and an official carrier directory. The PTA column is not proven to be a platform number.
+- Barranquilla/Soledad: S173 confirms four public waiting zones; no current geometry.
+- Bogotá Norte: S164 describes one level. Map photo in accessibility guide p.106 belongs to Salitre, not Norte; added as S179 for Salitre (index description, no direct image check).
+- Chiquinquirá and Pasto: official carrier directories; no platform geometry.
+- Tuluá: 2019 annual report mentions ticket office purchases in new terminal; current assignment unconfirmed.
+- Tunja: current terminal is Juana Velasco de Gallo; do not use north and south satellite designs.
+- Sogamoso, Aguachica, Valledupar and Medellín Sur: additional public descriptions without usable map.
 
-## Uitkomsten
+## Outcomes
 
-| Resultaatcategorie | Aantal |
+| Result category | Count |
 |---|---:|
 | secondary_only | 10 |
 | location_only | 8 |
@@ -30,6 +30,6 @@ Cali: S169, Universidad del Valle, juli 2015, PGIRS, gedrukte pagina's 39–41 (
 | access_blocked | 1 |
 | no_plan | 1 |
 
-De volledige [CSV-review](../../data/remaining_47_review.csv) bevat voor elke kandidaat een representatieve zoekresultaat-URL, uitkomst, bron-ID indien relevant en vervolgstap. Verworpen of zwakke treffers zijn nadrukkelijk geen bewijs van een kaart; alleen de nieuwe relevante bronnen zijn opgenomen in de bronnencatalogus. Bij één directe siteblokkade is de oorspronkelijke inhoud niet bevestigd. Geen enkel resultaat maakt de huidige indeling automatisch betrouwbaar.
+The complete [CSV review](../../data/remaining_47_review.csv) contains a representative search result URL, outcome, source ID where relevant and next step for each candidate. Rejected or weak hits are explicitly not evidence of a map; only new relevant sources were added to the source catalogue. One direct site block prevented confirmation of original content. No result automatically makes the current layout reliable.
 
-Landelijke status: 60 kandidaten; acht kaartkandidaten, 46 deelinformatie, vier onopgelost, twee geen bevestigde centrale terminal in bedrijf. 14 stopkoppelingen blijven gehandhaafd. Alle 60 layout_verified=0. Er is geen GTFS-export en er zijn geen exploitanten benaderd. Volgende stap: contactgegevens en toestemmings-/kaartverzoeken voorbereiden voor alle acht kaartkandidaten en daarna de resterende 46.
+Nationwide status: 60 candidates; eight map candidates, 46 partial, four unresolved, two without confirmed operating central terminal. 14 stop links retained. All 60 layout_verified=0. No GTFS export and no operators contacted. Next step: prepare contact details and permission/map requests for all eight map candidates and then the remaining 46.

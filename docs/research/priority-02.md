@@ -1,47 +1,47 @@
-# Onderzoeksbatch 02 — tien terminals
+# Research batch 02 — ten terminals
 
-Peildatum 2027-01-01. Zie [bronnencatalogus](../sources.md) voor de directe bronnen. Alle bevindingen betreffen openbare reizigersinformatie en historische documentatie. Geen actuele geometrie geverifieerd.
+Reference date 2027-01-01. See [source catalogue](../sources.md) for direct sources. All findings concern public passenger information and historical documentation. No current geometry verified.
 
-| Prioriteit | Terminal | Bronnen | Resultaat | Nog nodig |
+| Priority | Terminal | Sources | Result | Still needed |
 |---|---|---|---|---|
-| 11 | Cúcuta | S34–S36 | Historische bouwtekening van de bestaande terminal, gebruikt als referentie in een studie voor Villa del Rosario (2011). Gemeente beschrijft renovatie van acht opstapmuelles in 2023. Nieuwbouw apart houden. | Originele leesbare tekening, huidige indeling en status nieuwbouw |
-| 12 | Santa Marta | S37 | Toeristische beschrijving noemt drie toegangen en meer dan 25 busplatforms; datum en aantallen niet geverifieerd. | Officiële actuele plattegrond, perronnummers |
-| 13 | Ibagué | S38 | Operatorhistorie noemt 21 busplatforms, 12 voor taxi's en 9 voor vans. Historische momentopname. | Kaart met actuele platformlocaties en modaliteiten |
-| 14 | Neiva | S39–S41, S56 | Officiële beschrijving heeft vijf functionele modules; oudere bron noemt kleurcodering. Regionale module gebouwd in 2017. | Actuele kaart en kleuren, positie modules en loopverbindingen |
-| 15 | Pasto | S07, S42–S44, S57 | Kaartsectie operator bevat tekst over zone 2, maar afbeelding ontbreekt. Aanbestedingsdossier vereist as-built tekeningen. | Originele kaart en oplevertekeningen, status Terminal Alterno |
-| 16 | Popayán | S45–S46 | Inspectiefoto's bestaande terminal, onder meer wachtzaal 09. SETP-ontwerpen zijn een ander project. | Actuele reizigersplattegrond, wachtzalen en perrons |
-| 17 | Villavicencio | S09, S47 | Eerste niveau reizigersoperatie en commercie, tweede niveau kantoren. Reglement onderscheidt vertrek- en aankomstplatforms. | Kaart, publieke toegang tweede niveau en platformindeling |
-| 18 | Tunja | S12, S48–S49 | Oplevering nieuwe terminal (2019): drie niveaus, liften, circa 70 busbaaien. Actuele exploitatie bevestigd in december 2026. | Actuele plattegrond Juana Velasco de Gallo; geen kaart oude locatie gebruiken |
-| 19 | Valledupar | S50–S52 | Locatiebeschrijving noemt twee niveaus en twee grote busbaaien, historische inspectiefoto's. Exploitatie eind 2026 bevestigd. | Kaart en toekomstige wijzigingen; niet verwarren met SIVA |
-| 20 | Sincelejo | S53–S55, S58 | Gemeente meldt juli 2026 dat centrale terminal nog project in fase drie is. In november nog financiering gezocht. | Afzonderlijke vertrekpunten per vervoerder; project opvolgen |
+| 11 | Cúcuta | S34–S36 | Historical construction drawing of the existing terminal, used as reference in a study for Villa del Rosario (2011). Municipality describes renovation of eight boarding bays in 2023. Keep new construction separate. | Original readable drawing, current layout and new construction status |
+| 12 | Santa Marta | S37 | Tourism description mentions three entrances and more than 25 bus platforms; date and counts unverified. | Official current floor plan, platform numbers |
+| 13 | Ibagué | S38 | Operator history mentions 21 bus platforms, 12 for taxis and 9 for vans. Historical snapshot. | Map of current platform locations and modes |
+| 14 | Neiva | S39–S41, S56 | Official description has five functional modules; older source mentions colour coding. Regional module built in 2017. | Current map and colours, module positions and walking connections |
+| 15 | Pasto | S07, S42–S44, S57 | Operator map section contains text about zone 2, but image is missing. Procurement file requires as-built drawings. | Original map and as-built drawings, Terminal Alterno status |
+| 16 | Popayán | S45–S46 | Inspection photographs of existing terminal, including waiting room 09. SETP designs are another project. | Current passenger floor plan, waiting rooms and platforms |
+| 17 | Villavicencio | S09, S47 | First level for passenger operations and commerce, second for offices. Regulations distinguish departure and arrival platforms. | Map, public access to second level and platform layout |
+| 18 | Tunja | S12, S48–S49 | New terminal completed (2019): three levels, lifts, approximately 70 bus bays. Current operations confirmed in December 2026. | Current Juana Velasco de Gallo floor plan; do not use old site map |
+| 19 | Valledupar | S50–S52 | Site description mentions two levels and two large bus bays, historical inspection photographs. Operations confirmed at end of 2026. | Map and future changes; do not confuse with SIVA |
+| 20 | Sincelejo | S53–S55, S58 | Municipality reported in July 2026 that central terminal was still a phase-three project. Funding still sought in November. | Separate departure points per carrier; monitor project |
 
-## Cúcuta — belangrijkste kaartvondst
+## Cúcuta — main map finding
 
-S34, PDF-pagina 17, is in de zoekindex geïdentificeerd als een architectonische plattegrond van de terminal in Cúcuta. De titel van het proefschrift gaat over een ontwerp voor Villa del Rosario; de kaart op pagina 17 behoort tot de referentievoorbeelden, niet de ontworpen terminal in Villa del Rosario. De studie is van 2011 (titel en datum op PDF-pagina 4). [Titelpagina](https://catalogobiblioteca.ufps.edu.co/descargas/tesis/0500714.pdf#page=4).
+S34, PDF page 17, is identified in the search index as an architectural floor plan of the terminal in Cúcuta. The thesis title concerns a design for Villa del Rosario; the map on page 17 belongs to reference examples, not the proposed terminal in Villa del Rosario. The study dates from 2011 (title and date on PDF page 4). [Title page](https://catalogobiblioteca.ufps.edu.co/descargas/tesis/0500714.pdf#page=4).
 
-De index geeft een visuele beschrijving van de tekening, maar directe PDF-weergave en resolutiecontrole waren niet beschikbaar. De status `plan_found` markeert een concrete historische kaartbron, niet een leesbare of gevalideerde kaart. De acht muelles uit het gemeentelijke renovatiebericht in 2023 bewijzen niet de huidige geometrie of specifieke perronnummers. S36 betreft nieuwbouw; ingebruikname is niet bevestigd. Het plan voor Cúcuta in het stedelijke mobiliteitsplan [PMSS, p. 9](https://cucuta.gov.co/wp-content/uploads/2023/02/PAF024-UT-7-GEN-INF-BIM-Presentacion-Diseno-de-Infraestructura-Soporte.pdf#page=9) is een ontwerpoptie, niet als bestaande plattegrond gebruiken.
+The index gives a visual description of the drawing, but direct PDF rendering and resolution checks were unavailable. Status `plan_found` indicates a concrete historical map source, not a readable or validated map. The eight bays from the municipal renovation report in 2023 do not establish current geometry or specific platform numbers. S36 concerns new construction; opening is unconfirmed. The Cúcuta plan in the urban mobility plan [PMSS, p. 9](https://cucuta.gov.co/wp-content/uploads/2023/02/PAF024-UT-7-GEN-INF-BIM-Presentacion-Diseno-de-Infraestructura-Soporte.pdf#page=9) is a design option, not an existing floor plan.
 
-## Neiva — functionele modules
+## Neiva — functional modules
 
-De huidige operatorpagina S39 beschrijft Centenario (langeafstands/luxe), Regional (regionale verbindingen), Antiguo (landelijke verbindingen), Mixtos (gemengd vervoer) en Descenso (uitstap en aansluiting taxi). S40 geeft historisch rood/blauw/groen/oranje/geel bij vijf toenmalige modules. De labels en kleuren niet als actuele koppeling gebruiken zonder verificatie; S41 bevestigt uitbreiding met Regional in 2017. Het overzicht vormt geen geometrisch netwerk.
+Current operator page S39 describes Centenario (long-distance/luxury), Regional (regional connections), Antiguo (rural connections), Mixtos (mixed transport) and Descenso (alighting and taxi connection). S40 historically identifies red/blue/green/orange/yellow for five modules at that time. Do not use labels and colours as current associations without verification; S41 confirms the Regional expansion in 2017. The overview is not a geometric network.
 
-## Pasto — concrete aanvraagsporen
+## Pasto — concrete request leads
 
-S07 toont bij de kaartsectie tekst over de eerste verdieping van zone 2; de kaartafbeelding staat nog als niet beschikbaar. S44 vraagt in het bouwcontract om revisietekeningen (planos récord). Het document is bewijs dat deze tekeningen gevraagd zijn, niet bewijs dat ze publiek beschikbaar zijn of daadwerkelijk opgeleverd zijn. Vraag bij de beheerder de actuele publieke reizigersplattegrond en indien beschikbaar een geschikt uittreksel van de revisietekeningen op. S43 beschrijft Terminal Alterno apart; status en identiteit verifiëren alvorens een extra kandidaat toe te voegen.
+S07 shows text about the first floor of zone 2 in the map section; map image remains unavailable. S44 requires as-built drawings (planos récord) in the construction contract. The document proves these drawings were requested, not that they are public or actually delivered. Request the current public passenger floor plan and, if available, a suitable extract of as-built drawings from the operator. S43 describes Terminal Alterno separately; verify status and identity before adding another candidate.
 
-## Sincelejo — nieuwe status
+## Sincelejo — new status
 
-`no_central_terminal` wordt gebruikt wanneer betrouwbare bronnen aangeven dat de onderzochte centrale reizigersterminal nog niet in bedrijf is. Het is geen uitspraak dat er geen busvervoer of opstapvoorzieningen zijn. S53 is de officiële stand juli 2026, S58 bevestigt dat de financiering in november 2026 nog een open punt was. S54 beschrijft verspreide private vertrekpunten. De kandidaat blijft behouden voor vervolgonderzoek; maak geen station dat alle vertrekpunten samenvoegt. Koppel eventuele afzonderlijke geverifieerde stops aan colombia-stops.
+`no_central_terminal` is used when reliable sources indicate that the central passenger terminal under investigation is not yet operating. It does not mean there is no bus service or boarding facility. S53 is the official status in July 2026, S58 confirms that funding remained unresolved in November 2026. S54 describes dispersed private departure points. Retain the candidate for further research; do not create a station combining all departure points. Link separate verified stops to colombia-stops.
 
-## Uitsluitingen en inspectierapport
+## Exclusions and inspection report
 
-- Pasto S42: architectonische nieuwbouwstudie uit 2014, Buesaquillo-Sena.
-- Popayán S46: voorstel voor stedelijke SETP-terminals, niet de intergemeentelijke busterminal.
-- Tunja: inspectie uit 2017 vond plaats voor oplevering van de nieuwe terminal in 2019; deze niet als plattegrond van Juana Velasco de Gallo gebruiken.
-- Valledupar: [SIVA Terminal Sur](https://siva.gov.co/siva-inauguro-la-terminal-sur-como-una-infraestructura-que-le-aporta-al-desarrollo-de-valledupar-y-al-fortalecimiento-de-la-movilidad-del-transporte-publico/) is infrastructuur voor stedelijk vervoer, niet de intergemeentelijke terminal.
-- Sincelejo S55: stedenbouwkundig concept; niet gerealiseerd bevestigd.
-- Het landelijke inspectierapport uit 2017 is opnieuw doorzocht met varianten van plano, mapa, fotografía en terminalnamen. Relevante geïndexeerde fotopagina's: Popayán (62), Valledupar (66), Neiva (80). Geen aanvullende informatiekaart naast de eerder gemelde twee bevestigd. De directe PDF-weergave was niet beschikbaar, dus het rapport is niet pagina voor pagina visueel beoordeeld. Een volledige visuele controle blijft open.
+- Pasto S42: architectural new construction study from 2014, Buesaquillo-Sena.
+- Popayán S46: urban SETP terminal proposal, not the intermunicipal bus terminal.
+- Tunja: 2017 inspection preceded completion of the new terminal in 2019; do not use it as the Juana Velasco de Gallo floor plan.
+- Valledupar: [SIVA Terminal Sur](https://siva.gov.co/siva-inauguro-la-terminal-sur-como-una-infraestructura-que-le-aporta-al-desarrollo-de-valledupar-y-al-fortalecimiento-de-la-movilidad-del-transporte-publico/) is urban transport infrastructure, not the intermunicipal terminal.
+- Sincelejo S55: urban planning concept; implementation unconfirmed.
+- The 2017 national inspection report was searched again using variants of plano, mapa, fotografía and terminal names. Relevant indexed photo pages: Popayán (62), Valledupar (66), Neiva (80). No additional information map beyond the two previously reported was confirmed. Direct PDF rendering was unavailable, so the report was not visually reviewed page by page. Full visual review remains open.
 
-## Resultaat en datacontrole
+## Result and data checks
 
-Vier concrete kaartbronnen (waarvan Cúcuta nieuw), negentien locaties met deelinformatie, 33 te onderzoeken kandidaten en één kandidaat zonder bevestigde centrale terminal in bedrijf. Totaal 57 rijen. Alle tien batchlocaties bijgewerkt; geen gevalideerde layouts, coördinaten, looproutes, stop-ID's of actuele toegankelijkheidskenmerken toegevoegd. Geen contactverzoeken verzonden en geen auteursrechtelijke bronbestanden gekopieerd.
+Four concrete map sources (Cúcuta newly added), nineteen locations with partial information, 33 candidates to investigate and one candidate without a confirmed operating central terminal. Total 57 rows. All ten batch locations updated; no validated layouts, coordinates, walking routes, stop IDs or current accessibility attributes added. No requests sent and no copyrighted source files copied.

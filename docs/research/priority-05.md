@@ -1,44 +1,44 @@
-# Onderzoeksbatch 05 — laatste vijftien kandidaten
+# Research batch 05 — final fifteen candidates
 
-Peildatum 2027-01-01. Zie [bronnencatalogus](../sources.md). Alle 15 resterende kandidaten onderzocht, inclusief heronderzoek van Arauca en Quibdó.
+Reference date 2027-01-01. See [source catalogue](../sources.md). All 15 remaining candidates investigated, including renewed research for Arauca and Quibdó.
 
-| Terminal | Status | Bronnen | Resultaat | Nog nodig |
+| Terminal | Status | Sources | Result | Still needed |
 |---|---|---|---|---|
-| Girardot | `partial` | S113, S114, S115 | Historische foto's van reizigerscorridor met perronaanduiding 3 en uitstapplatform; huidige indeling onbekend | Actuele kaart, perronnummers en locatiecontrole |
-| Honda | `partial` | S116, S117, S118 | Operationeel handboek Honda 2026 beschrijft reizigersvoorzieningen en opstap/uitstap; historische foto's; geen kaart | Actuele openbare plattegrond |
-| La Plata | `partial` | S119, S120, S121 | Historische foto's van wachtvoorzieningen; operatorwebsite met routeoverzicht; geen kaart | Indeling, opstap- en uitstapplaatsen, actuele routeaansluitingen |
-| Melgar | `plan_found` | S122, S123 | Brochure 2020 in UNIMINUTO-studie p. 50 bevat commerciële kaart eerste verdieping; afbeelding visueel beoordeeld; details te klein en actualiteit onbekend | Originele brochure op hoge resolutie; huidige publieke indeling en rechten controleren |
-| Ocaña | `partial` | S124, S125 | Historische foto's wachtvoorzieningen en opstapplatform; actuele commerciële terminalvermelding; geen kaart | Actuele reizigersplattegrond |
-| Pamplona | `partial` | S126, S127, S128 | Historische foto's loketten en opstap/uitstap; kaart in Sánchez 2015 is ontwerp voor San Vicente de Chucurí, niet Pamplona | Actuele kaart bestaande terminal |
-| Pitalito | `partial` | S129, S130 | Handboek versie 1 gedateerd 2019, gepubliceerd in 2025, beschrijft gemeenschappelijke uitstap en vervoerdersgebonden opstap; geen kaart | Actuele kaart en perrontoewijzing |
-| San Gil | `partial` | S131, S132, S133 | Officieel transparantieplan 2026 noemt loketten en stedelijke taxibaaien; 2026 krant noemt 84 wachtstoelen; academisch nieuw ontwerp niet als huidige kaart gebruiken | Actuele kaart en exacte taxiaansluiting |
-| Socorro | `partial` | S134, S135, S136 | Historische foto's van loketten, wachtruimte, reizigerscorridor, trap en rampaanduiding; haalbaarheidsstudie nieuwbouw 2006 niet gebruiken als bestaande kaart | Actuele kaart, niveau-indeling en toegankelijkheidscontrole |
-| Tuluá | `partial` | S137, S138, S139 | Nieuwe terminal geopend december 2019; 33 commerciële ruimten bij opening; gemeente bevestigt exploitatie 2026; historische foto's vóór 2019 niet gebruiken | Actuele kaart nieuwe locatie |
-| Villagarzón | `partial` | S140, S141, S142 | Gebouw gereed 2015 met 10 loketten, 12 winkels, opstap/uitstap; actuele exploitatie niet geverifieerd; afzonderlijke lokale coöperatievertrekken | Actuele exploitatie, kaart, individuele vertrekpunten apart koppelen |
-| Necoclí | `search_pending` | S143, S144, S145 | Gemeente kocht grond in 2023; ontwikkelingsplan 2024–2027 beoogt nog bouw en exploitatie; informele vertrekplaatsen niet als huidige centrale terminal bevestigd | Actuele realisatiestatus en eventuele individuele busvertrekken; maritieme terminals apart |
-| Turbo | `search_pending` | S146, S147, S148 | Commerciële directory vermeldt terminal; architectenproject en regionale aanwezigheid zijn geen bewijs huidige indeling of erkenning; actuele locatie onduidelijk | Verifieer bestaande landterminal en exploitant; havenprojecten apart |
-| Arauca | `search_pending` | S149, S150 | Gemeente noemt terminal; vervolgbronnen bevestigen bestuurlijk geschil en vertrek Asotrasmar november 2026; heropening of continuïteit niet bevestigd | Actuele exploitant, operationele vertrekplaats en reizigerskaart |
-| Quibdó | `search_pending` | S151, S152 | Toezichtsdossier 2026 verwijst naar feitelijke locatie Terminal Cabi in 2022; actuele exploitatie blijft onzeker; geen bruikbare kaart | Actuele vertrekplaats en beheerder bevestigen; geen oude indeling overnemen |
+| Girardot | `partial` | S113, S114, S115 | Historical photos of passenger corridor with platform marker 3 and alighting platform; current layout unknown | Current map, platform numbers and location check |
+| Honda | `partial` | S116, S117, S118 | 2026 Honda operations manual describes passenger facilities and boarding/alighting; historical photos; no map | Current public floor plan |
+| La Plata | `partial` | S119, S120, S121 | Historical waiting facility photos; operator website with route overview; no map | Layout, boarding and alighting points, current route connections |
+| Melgar | `plan_found` | S122, S123 | 2020 brochure in UNIMINUTO study p. 50 contains first-floor commercial map; image visually reviewed; details too small and currency unknown | Original high-resolution brochure; verify current public layout and rights |
+| Ocaña | `partial` | S124, S125 | Historical waiting facility and boarding platform photos; current commercial terminal listing; no map | Current passenger floor plan |
+| Pamplona | `partial` | S126, S127, S128 | Historical ticket office and boarding/alighting photos; map in Sánchez 2015 is a design for San Vicente de Chucurí, not Pamplona | Current existing terminal map |
+| Pitalito | `partial` | S129, S130 | Manual version 1 dated 2019, published in 2025, describes shared alighting and carrier-specific boarding; no map | Current map and platform assignment |
+| San Gil | `partial` | S131, S132, S133 | Official 2026 transparency plan mentions ticket offices and urban taxi bays; 2026 newspaper reports 84 waiting seats; do not use academic new design as current map | Current map and precise taxi connection |
+| Socorro | `partial` | S134, S135, S136 | Historical photos of ticket offices, waiting space, passenger corridor, stairs and ramp signage; do not use 2006 new construction feasibility study as existing map | Current map, level layout and accessibility check |
+| Tuluá | `partial` | S137, S138, S139 | New terminal opened December 2019; 33 commercial spaces at opening; municipality confirms operation in 2026; do not use photos predating 2019 | Current new site map |
+| Villagarzón | `partial` | S140, S141, S142 | Building completed in 2015 with 10 ticket offices, 12 shops and boarding/alighting; current operation unverified; separate local cooperative departures | Current operation, map, link individual departure points separately |
+| Necoclí | `search_pending` | S143, S144, S145 | Municipality purchased land in 2023; 2024–2027 development plan still envisages construction and operation; informal departure points not confirmed as current central terminal | Current implementation status and individual bus departures; separate maritime terminals |
+| Turbo | `search_pending` | S146, S147, S148 | Commercial directory lists terminal; architect's project and regional presence do not prove current layout or authorization; current location unclear | Verify existing land terminal and operator; separate port projects |
+| Arauca | `search_pending` | S149, S150 | Municipality mentions terminal; follow-up sources confirm administrative dispute and Asotrasmar departure in November 2026; reopening or continuity unconfirmed | Current operator, operating departure point and passenger map |
+| Quibdó | `search_pending` | S151, S152 | 2026 oversight file refers to actual Terminal Cabi location in 2022; current operation uncertain; no usable map | Confirm current departure point and operator; do not adopt old layout |
 
-## Melgar: nieuwe concrete kaartbron
+## Melgar: new concrete map source
 
-De studie *Modelo de gestión financiera de la Terminal de Transportes de Melgar* reproduceert een brochure van de operator uit 2020. Op PDF-pagina 50 (illustratie 5, vak voor verkoop van commerciële ruimten) staat een kaart met de aanduiding **1er PISO**, naast foto's en een luchtfoto van het bestaande complex. PDF-pagina 49 vermeldt ingebruikname op 25 augustus 2018. De afbeelding op p. 50 is rechtstreeks visueel bekeken; het is een compacte commerciële kaart, geen volledig leesbare bouwtekening. De kleine legenda kan niet betrouwbaar worden gelezen; er zijn geen perron-ID's, afstanden, coördinaten of paden uit afgeleid. De huidige website is in de zoekindex beschikbaar; directe opening gaf een toegangscontrole. Vraag de oorspronkelijke brochure of een actuele reizigerskaart op bij de operator.
+The study *Modelo de gestión financiera de la Terminal de Transportes de Melgar* reproduces a 2020 operator brochure. PDF page 50 (illustration 5, commercial space sales section) contains a map labelled **1er PISO**, alongside photographs and an aerial image of the existing complex. PDF page 49 reports opening on 25 August 2018. The image on p. 50 was directly reviewed visually; it is a compact commercial map, not a fully readable construction drawing. The small legend cannot be reliably read; no platform IDs, distances, coordinates or paths were derived from it. The current website is available in the search index; direct opening returned an access check. Request the original brochure or current passenger map from the operator.
 
-## Uitsluitingen en onzekerheden
+## Exclusions and uncertainties
 
-- Pamplona: Sánchez (2015) levert concrete tekeningen op, maar de titel noemt San Vicente de Chucurí in Santander. De universiteitsnaam is niet de projectlocatie.
-- Tuluá: de nieuwe terminal opende in december 2019; oude foto's en oude locatie-informatie zijn geen bewijs van de actuele indeling.
-- Girardot, San Gil en Socorro: verplaatsingsstudies en haalbaarheidsontwerpen niet als huidige kaart gebruiken.
-- Honda: de zoekindex geeft een koptekst die Tuluá noemt, maar de inhoud identificeert expliciet het operationele handboek van Honda; de operator vermeldt het handboek 2026. Het bevat geen bevestigde fysieke kaart.
-- Pitalito: PDF geplaatst in 2025, interne versiedatum 2019. Niet als in 2025 herziene situatie aanmerken.
-- Villagarzón: bewijs van historisch gebouwd complex, geen onafhankelijke actuele exploitatietoets. De lokale coöperatie heeft aparte vertrekpunten.
-- Arauca, Quibdó, Necoclí, Turbo: getoetst, maar status blijft `search_pending`. Geen onjuiste claim van sluiting of actuele homologatie; tijdelijke/afzonderlijke vertrekken apart uitzoeken. Necoclí's gemeentelijke stukken wijzen op een bouwdoel, maar realisatie na de planvaststelling is niet bevestigd. Het Quibdó-artikel over mogelijk sluitingsrisico was niet rechtstreeks opvraagbaar; alleen de zoekindex is gezien.
-- De eerdere fotokaarten Bogotá Sur en Manizales konden opnieuw niet met de screenshotfunctie worden opgehaald; geen verandering van hun status.
+- Pamplona: Sánchez (2015) provides concrete drawings, but the title names San Vicente de Chucurí in Santander. The university name is not the project location.
+- Tuluá: new terminal opened in December 2019; old photos and location information do not prove current layout.
+- Girardot, San Gil and Socorro: do not use relocation studies and feasibility designs as current maps.
+- Honda: search index gives a heading mentioning Tuluá, but content explicitly identifies Honda operations manual; operator lists 2026 manual. It contains no confirmed physical map.
+- Pitalito: PDF posted in 2025, internal version date 2019. Do not treat as a situation revised in 2025.
+- Villagarzón: evidence of historically completed complex, no independent current operating check. Local cooperative has separate departure points.
+- Arauca, Quibdó, Necoclí, Turbo: reviewed, but status remains `search_pending`. No incorrect claim of closure or current authorization; investigate temporary/separate departures independently. Necoclí municipal documents indicate a construction goal, but completion after plan adoption is unconfirmed. Quibdó article on possible closure risk was not directly accessible; only the search index was seen.
+- Earlier Bogotá Sur and Manizales map photographs again could not be retrieved with screenshot function; no status change.
 
-## Eindstand eerste landelijke zoekronde
+## Final status of first nationwide search round
 
-57 onderzochte kandidaatlocaties, geen garantie dat dit alle terminals in Colombia omvat: 5 `plan_found`, 46 `partial`, 4 `search_pending`, 2 `no_central_terminal`. 40 nieuwe bronverwijzingen (113–152); totaal 152 bronnen. De vijf kaartkandidaten zijn Bogotá Salitre, Medellín Norte, Garagoa, Cúcuta en Melgar. De kaartfoto's Bogotá Sur en Manizales zijn aanvullende kandidaten; nog geen leesbare kaart beoordeeld.
+57 investigated candidate locations, no guarantee this includes all Colombian terminals: 5 `plan_found`, 46 `partial`, 4 `search_pending`, 2 `no_central_terminal`. 40 new source references (113–152); total 152 sources. Five map candidates are Bogotá Salitre, Medellín Norte, Garagoa, Cúcuta and Melgar. Bogotá Sur and Manizales map photographs are additional candidates; no readable map reviewed yet.
 
-Geen indeling is op actualiteit geverifieerd. Alle `colombia_stop_id` leeg en `layout_verified=0`; geen geometrie, looptijd, perronnummer of toegankelijkheid als geverifieerd toegevoegd. Geen contactverzoeken verzonden of externe PDF's gekopieerd.
+No layout verified as current. All `colombia_stop_id` empty and `layout_verified=0`; no geometry, walking time, platform number or accessibility added as verified. No requests sent or external PDFs copied.
 
-Volgende fase: landelijke dispatchinventaris actualiseren, kaarten met beheerder verifiëren en stopkoppelingen via colombia-stops voorbereiden; pas daarna stations en GTFS Pathways modelleren.
+Next phase: update national dispatch inventory, verify maps with operators and prepare stop links via colombia-stops; only then model stations and GTFS Pathways.
