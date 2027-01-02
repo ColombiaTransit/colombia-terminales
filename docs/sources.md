@@ -204,6 +204,7 @@ Reference date: 2027-01-02. The following are source references, not local copie
 | S198 | barrancabermeja | ALIANZA PUBLICA PARA EL DESARROLLO INTEGRAL - COMPRADOR | 2026-07-15 | process metadata | CP-PR-2026-054: Consulting for new central terminal; no proof of opening. Source: dataset S184 only. | [Open source](https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.10515334) |
 | S199 | Bogotá Sur | TERMINAL DE TRANSPORTE S.A | 2022-06-06 | process metadata | COT-38-2022: Request for plan cabinets for central archive; no drawings confirmed as attachments. Source: dataset S184 only. | [Open source](https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.2967283) |
 | S200 | sogamoso | TERMINAL DE TRANSPORTES DE SOGAMOSO S.A | 2023-01-16 | process metadata | IPMC-001-2023: Design and installation of signage at existing terminal; no map confirmed. Source: dataset S184 only. | [Open source](https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.3769406) |
+| S201 | Nationwide | SuperTransporte | 2022-09-20 to 2025-03-10 | 24–25 | Table of 31 terminals with source status: 27 Habilitada, 4 No Habilitada; accompanying text gives different totals; not a complete or current register | [Open source](https://www.supertransporte.gov.co/documentos/2025/abril/Planeacion_11/INFORME_GESTION_20-09-2022_AL_10-03-2025.pdf#page=24) |
 
 ## Second search round — nationwide candidates
 

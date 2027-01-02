@@ -63,6 +63,10 @@ The private Overpass server was audited against all 60 terminal candidates. See 
 
 [Stop location evidence](docs/research/stop-location-evidence.md) and [structured review](data/stop_location_evidence.csv) record five high-confidence location conflicts, one probable location conflict, six additional geometric review flags and three central-terminal identity reviews. The evidence differentiates source coordinates, OSM object centres and nearest mapped polygon boundaries; no Colombia-stops record was changed.
 
+## Terminal authorization, 2 January 2027
+
+A SuperTransporte report covering the period through 10 March 2025 lists 31 of the 60 candidates with an authorization status: 27 `Habilitada`, 4 `No Habilitada`. See [report](docs/research/terminal-authorization.md) and [data](data/terminal_authorization.csv). The list is neither complete nor current; no research statuses were changed.
+
 ## Refreshing dispatch data
 
 The initial search contained 57 candidates, including 49 terminals from Table 20 of a 2020 ministry report; as of 2 January there are 60. This is not a current list of authorized terminals.
