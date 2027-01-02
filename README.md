@@ -29,7 +29,15 @@ Doel is herbruikbare broninformatie voor ColombiaTransit en, na verificatie, GTF
 
 Stand na batch 05: alle 57 kandidaten hebben een eerste openbare zoekronde gehad, inclusief vervolgonderzoek voor Arauca en Quibdó. 5 concrete kaartbronnen, 46 terminals met deelinformatie, 4 nog onopgeloste kandidaten en 2 kandidaten zonder bevestigde centrale terminal in bedrijf. De Melgar-kaart uit 2020 is visueel bekeken, maar de kleine legenda is niet voldoende leesbaar. Voor Bogotá Sur en Manizales zijn historische foto's van informatieplattegronden geïdentificeerd in een inspectierapport; de afbeeldingen zelf zijn nog niet visueel beoordeeld. De kaartbron van Cúcuta dateert uit 2011; ook daar is de PDF-afbeelding nog niet rechtstreeks beoordeeld. Geen enkele indeling is als actueel geverifieerd.
 
-De kolom `research_id` is alleen een onderzoeksreferentie. `colombia_stop_id` blijft leeg totdat de koppeling met colombia-stops is gecontroleerd. De gemeente is een kandidaatlocatie, geen geverifieerde coördinaat.
+## Inventarisactualisatie 2 januari 2027
+
+De officiële dispatchgegevens zijn live opgehaald voor 2025 en 2026. Zie [vergelijking en stopkoppelingen](docs/research/dispatch-reconciliation.md). Beide jaren melden dezelfde 51 terminalnamen; 2026 bevat gegevens tot 7 april. Drie aanvullende kandidaten (Cartagena Norte, Planeta Rica en Yarumal) brengen de inventaris op **60**: 5 kaartbronnen, 49 partial, 4 search_pending, 2 no_central_terminal.
+
+- [Dispatchsnapshot](data/dispatch_terminal_snapshot.csv): resultaten per jaar en oorspronkelijke bronnaam.
+- [Dispatchvergelijking](data/dispatch_terminal_matches.csv): alle 60 kandidaten; afwezigheid uit de snapshot is geen sluitingsbewijs.
+- [Stopkoppelingen en review](data/stop_link_review.csv): vergelijking met de vastgelegde versie van colombia-stops.
+
+De kolom `research_id` is alleen een onderzoeksreferentie. 14 terminal-ID's zijn gekoppeld aan bestaande, passende en als verified gemarkeerde records in colombia-stops; de overige 46 blijven leeg tot verificatie. De gemeente is een kandidaatlocatie, geen geverifieerde coördinaat.
 
 Status:
 - `plan_found`: een concrete tekening geïdentificeerd (eventueel via een zoekindex); leesbaarheid en huidige indeling kunnen nog onbevestigd zijn.
@@ -41,7 +49,7 @@ Status:
 
 ## Dispatchgegevens actualiseren
 
-De inventaris bevat per 1 januari 2027 57 kandidaten, waaronder 49 terminals uit tabel 20 van een ministerieel rapport uit 2020. Dit is geen actuele lijst van gehomologeerde terminals.
+De eerste zoekronde bevatte 57 kandidaten, waaronder 49 terminals uit tabel 20 van een ministerieel rapport uit 2020; per 2 januari zijn er 60. Dit is geen actuele lijst van gehomologeerde terminals.
 
 Haal de unieke gerapporteerde terminalnamen uit het openbare Socrata-dataset op, voor een zelfgekozen periode (einddatum exclusief):
 
@@ -49,11 +57,11 @@ Haal de unieke gerapporteerde terminalnamen uit het openbare Socrata-dataset op,
 python scripts/fetch_dispatch_terminals.py --start 2026-01-01 --end 2027-01-01 > dispatch-terminals-2026.csv
 ```
 
-De query geeft de bronnaam, het aantal datasetregels en de eerste en laatste rapportagedatum. Het aantal regels is niet het aantal ritten of passagiers. De uitvoer is een apart onderzoeksbestand en overschrijft de inventaris niet. Controleer aliassen en locatie voordat kandidaten worden gekoppeld. De live API-query is nog niet succesvol uitgevoerd; de scriptlogica en CSV-uitvoer zijn met een testrespons gecontroleerd.
+De query geeft de bronnaam, het aantal datasetregels en de eerste en laatste rapportagedatum. Het aantal regels is niet het aantal ritten of passagiers. De uitvoer is een apart onderzoeksbestand en overschrijft de inventaris niet. Controleer aliassen en locatie voordat kandidaten worden gekoppeld. De equivalente gegroepeerde API-query is op 2 januari 2027 succesvol uitgevoerd. Zie de snapshot en documentatie voor de resultaten en de beperkte brondekking.
 
 ## Vervolg
 
-1. Vergelijk de landelijke kandidatenlijst met actuele officiële dispatchgegevens en verifieer de actuele status, in het bijzonder Arauca, Necoclí, Quibdó en Turbo.
+1. Herhaal de dispatchvergelijking bij bronupdates en verifieer de actuele status van de negen niet-gerapporteerde kandidaten; in het bijzonder Arauca, Necoclí, Quibdó en Turbo.
 2. Vraag eerst actuele, openbare reizigersplattegronden of revisietekeningen op voor de vijf kaartkandidaten; controleer daarna de koppeling met colombia-stops.
 3. Verifieer de actuele reizigersindeling en gebruiksrechten.
 4. Digitaliseer alleen bewezen gegevens; registreer onbekende waarden als onbekend.
