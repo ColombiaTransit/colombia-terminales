@@ -1,35 +1,35 @@
-# Onderzoeksbatch 04 — tien terminals
+# Research batch 04 — ten terminals
 
-Peildatum 2027-01-01. Zie [bronnencatalogus](../sources.md). Dit is brononderzoek voor stations en GTFS Pathways, geen gevalideerde geometrie.
+Reference date 2027-01-01. See [source catalogue](../sources.md). This is source research for stations and GTFS Pathways, not validated geometry.
 
-| Prioriteit | Terminal | Bronnen | Resultaat | Nog nodig |
+| Priority | Terminal | Sources | Result | Still needed |
 |---|---|---|---|---|
-| 31 | Aguachica | S89–S90 | Operator noemt 144 wachtplaatsen, bagagebewaring en informatievoorziening. Datering van de voorzieningen onbekend. | Actuele reizigersplattegrond |
-| 32 | Aguazul | S91–S93 | Historische foto's van loketten, wachtzaal en opstapplatform. Ruimtelijk plan 2022 onderscheidt bestaande en mogelijke toekomstige locatie. | Actuele exploitatie, locatie, kaart en erkenning verifiëren |
-| 33 | Apartadó | S94–S95 | Ontwikkelingsplan beschrijft beperkte ruimten voor wachten, ticketverkoop en opstap/uitstap; verbetering gepland. | Actuele reizigerskaart en gerealiseerde maatregelen |
-| 34 | Arauca | S96–S97 | Vervoerder vermeldt gemeentelijke terminal; beheer/continuïteit onzeker na vertrek Asotrasmar in november 2026. | Actuele exploitant en vertrekplaats bevestigen; kaart |
-| 35 | Buga | S98–S99 | Historische foto's van informatievoorziening en reizigerszones. | Actuele indeling en aanduidingen |
-| 36 | Caucasia | S100–S102 | Historische foto's van loketten en opstapplatforms bij TETRACAUCA. | Actuele kaart; locatie van mogelijke nieuwbouw niet overnemen |
-| 37 | Chiquinquirá | S103–S104 | Historische foto's van wachtzaal en afzonderlijke opstap- en uitstapplatforms. | Actuele kaart en perrontoewijzing |
-| 38 | Espinal | S105–S106 | Operator noemt 22 loketten, 35 commerciële ruimten en wachtzaal; inspectie toont historisch opstapplatform. | Actualiteit aantallen en kaart |
-| 39 | Fusagasugá | S107–S109 | Historische foto's taxistandplaats, wachtruimte en opstapzone; directeur noemt vijf bedrijven met permanente loketten in 2026. | Reizigerskaart huidige gebouw; exacte taxi-overstap |
-| 40 | Garzón | S110–S112 | Secundaire bron noemt drie toegangen en 16 loketten; inspectie bevat historische afbeeldingen. | Actualiteit aantallen en kaart |
+| 31 | Aguachica | S89–S90 | Operator reports 144 waiting spaces, luggage storage and information services. Date of facilities unknown. | Current passenger floor plan |
+| 32 | Aguazul | S91–S93 | Historical photos of ticket offices, waiting room and boarding platform. 2022 spatial plan distinguishes existing and potential future site. | Verify current operation, location, map and authorization |
+| 33 | Apartadó | S94–S95 | Development plan describes limited spaces for waiting, ticket sales and boarding/alighting; improvement planned. | Current passenger map and implemented measures |
+| 34 | Arauca | S96–S97 | Carrier lists municipal terminal; administration/continuity uncertain after Asotrasmar departure in November 2026. | Confirm current operator and departure point; map |
+| 35 | Buga | S98–S99 | Historical photos of information services and passenger zones. | Current layout and labels |
+| 36 | Caucasia | S100–S102 | Historical photos of ticket offices and boarding platforms at TETRACAUCA. | Current map; do not adopt potential new construction location |
+| 37 | Chiquinquirá | S103–S104 | Historical photos of waiting room and separate boarding and alighting platforms. | Current map and platform assignment |
+| 38 | Espinal | S105–S106 | Operator reports 22 ticket offices, 35 commercial spaces and waiting room; inspection shows historical boarding platform. | Currency of counts and map |
+| 39 | Fusagasugá | S107–S109 | Historical photos of taxi rank, waiting area and boarding zone; director reports five companies with permanent ticket offices in 2026. | Current building passenger map; precise taxi transfer |
+| 40 | Garzón | S110–S112 | Secondary source mentions three entrances and 16 ticket offices; inspection includes historical images. | Currency of counts and map |
 
-## Actualiteit en uitsluitingen
+## Currency and exclusions
 
-- S92: Aguazul, eventuele verplaatsing uit ruimtelijk plan 2022 is geen bewijs van gerealiseerde nieuwe terminal; S93 bewijst geen actuele homologatie.
-- S94: Apartadó, ontwikkelingsplan 2024–2027 is deels beschrijving van bestaande situatie en deels uitvoeringsdoelen. De maatregelen zijn niet als gerealiseerd geregistreerd.
-- S97: Arauca, de bestaande gemeentelijke terminal niet als definitief gesloten markeren; actuele exploitatie is niet bevestigd. Algemene commerciële informatie zonder betrouwbare datering is onvoldoende als bewijs van huidige indeling.
-- S102: Caucasia, in een waarderingsdocument genoemde kandidaatlocatie Las Malvinas is geen bestaande terminalkaart.
-- S109: Fusagasugá, ruimtelijke verplaatsing naar toekomstige intermodale terminal, geen bewijs van gerealiseerde bouw.
-- Voor Espinal is een operationeel handboek gevonden, maar de zoekindex noemt ook Tuluá. Dit is niet gebruikt als bewijs van de indeling van Espinal.
+- S92: Aguazul, potential relocation from 2022 spatial plan is not evidence of completed new terminal; S93 does not prove current authorization.
+- S94: Apartadó, 2024–2027 development plan partly describes existing conditions and partly implementation goals. Measures are not recorded as completed.
+- S97: Arauca, do not mark existing municipal terminal as permanently closed; current operations unconfirmed. General commercial information without reliable dating is insufficient evidence of current layout.
+- S102: Caucasia, candidate site Las Malvinas mentioned in a valuation document is not a map of existing terminal.
+- S109: Fusagasugá, spatial relocation to future intermodal terminal, no proof of completed construction.
+- An operations manual was found for Espinal, but search index also mentions Tuluá. It was not used as evidence of Espinal layout.
 
-## Historische inspecties
+## Historical inspections
 
-De geïndexeerde fotobeschrijvingen van SuperTransporte (2017) zijn per terminal gecontroleerd: Aguazul p. 60, Buga p. 116, Caucasia p. 31, Chiquinquirá p. 48, Espinal p. 108, Fusagasugá p. 70 en Garzón p. 76. De afbeeldingen zelf zijn niet rechtstreeks visueel beoordeeld. Ze tonen geen bevestigde volledige plattegrond; voorzieningen en ligging kunnen na 2017 veranderd zijn.
+Indexed SuperTransporte (2017) photograph descriptions were checked by terminal: Aguazul p. 60, Buga p. 116, Caucasia p. 31, Chiquinquirá p. 48, Espinal p. 108, Fusagasugá p. 70 and Garzón p. 76. The images themselves were not directly visually reviewed. They show no confirmed complete floor plan; facilities and positions may have changed since 2017.
 
-## Resultaat en datacontrole
+## Result and data checks
 
-10 locaties onderzocht; negen van search_pending naar partial. Arauca blijft search_pending met nieuwe bronnen. Geen nieuwe concrete plattegrond van een bestaande terminal bevestigd. Totaal 57 rijen: 4 plan_found, 36 partial, 15 search_pending, 2 no_central_terminal. Geen stop-ID's, coördinaten, padgeometrie, looptijden of toegankelijkheidsclaims toegevoegd. Geen contactverzoeken verstuurd, geen externe PDF's gekopieerd.
+10 locations investigated; nine from search_pending to partial. Arauca remains search_pending with new sources. No new concrete floor plan of an existing terminal confirmed. Total 57 rows: 4 plan_found, 36 partial, 15 search_pending, 2 no_central_terminal. No stop IDs, coordinates, path geometry, walking times or accessibility claims added. No requests sent, no external PDFs copied.
 
-Volgende batch: Girardot, Honda, La Plata, Melgar, Ocaña, Pamplona, Pitalito, San Gil, Socorro en Tuluá.
+Next batch: Girardot, Honda, La Plata, Melgar, Ocaña, Pamplona, Pitalito, San Gil, Socorro and Tuluá.

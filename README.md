@@ -1,82 +1,78 @@
 # colombia-terminales
 
-Onderzoek naar de fysieke indeling van de Colombiaanse intergemeentelijke busterminals: reizigersvoorzieningen, perrons, verdiepingen en overstapmogelijkheden.
+Research into the physical layout of Colombia's intermunicipal bus terminals: passenger facilities, platforms, levels and transfer opportunities.
 
-Doel is herbruikbare broninformatie voor ColombiaTransit en, na verificatie, GTFS-stations en Pathways.
+The goal is reusable source information for ColombiaTransit and, after verification, GTFS stations and Pathways.
 
-## Uitgangspunten
+## Principles
 
-- `colombia-stops` blijft de centrale bron voor halte-ID's en coördinaten. Koppel terminals aan bestaande `CO...`-ID's; maak hier geen tweede onafhankelijke halte-ID-database.
-- Maak onderscheid tussen bestaande terminals, historische indelingen en niet-gebouwde ontwerpen.
-- Registreer bron, datum, pagina, betrouwbaarheid, gebruiksrechten en verificatiestatus.
-- Publiceer geen kopieën van documenten zonder passende toestemming of licentie. Bewaar in dit openbare repository in eerste instantie alleen bronverwijzingen en eigen onderzoeksnotities.
-- Maak geen schatting van perronnummers, coördinaten, toegankelijkheid of interne looptijden wanneer bewijs ontbreekt.
-- Wijzigingen bij voorkeur via pull requests.
+- `colombia-stops` remains the central source for stop IDs and coordinates. Link terminals to existing `CO...` IDs; do not create a second independent stop ID database here.
+- Distinguish existing terminals, historical layouts and unbuilt designs.
+- Record source, date, page, confidence, usage rights and verification status.
+- Do not publish document copies without appropriate permission or licensing. Initially retain only source references and original research notes in this public repository.
+- Do not estimate platform numbers, coordinates, accessibility or internal walking times where evidence is missing.
+- Prefer changes via pull requests.
 
-## Onderzoeksinventaris
+## Research inventory
 
-- [data/terminal_research.csv](data/terminal_research.csv): kandidaten en status per terminal.
-- [docs/sources.md](docs/sources.md): bronnencatalogus met paginaverwijzingen en landelijke onderzoeksbronnen.
-- [Onderzoeksbatch 01](docs/research/priority-01.md): de eerste tien prioriteiten (elf terminals), nieuwe kaartkandidaten en verificatievragen.
+- [data/terminal_research.csv](data/terminal_research.csv): candidates and status per terminal.
+- [docs/sources.md](docs/sources.md): source catalogue with page references and nationwide research sources.
+- [Research batch 01](docs/research/priority-01.md): first ten priorities (eleven terminals), new map candidates and verification questions.
+- [Research batch 02](docs/research/priority-02.md): next ten terminals, Cúcuta map source and the special situation in Sincelejo.
+- [Research batch 03](docs/research/priority-03.md): next ten locations, distinction between existing and future terminals and Buenaventura currency check.
+- [Research batch 04](docs/research/priority-04.md): Aguachica through Garzón; historical photographs, operational descriptions and current uncertainty in Arauca.
+- [Research batch 05](docs/research/priority-05.md): final fifteen candidates; Melgar map source and four unresolved locations.
 
-- [Onderzoeksbatch 02](docs/research/priority-02.md): tien volgende terminals, Cúcuta-kaartbron en de bijzondere situatie in Sincelejo.
+Status after batch 05: all 57 candidates underwent an initial public search, including follow-up research for Arauca and Quibdó. 5 concrete map sources, 46 terminals with partial information, 4 unresolved candidates and 2 candidates without a confirmed operating central terminal. The 2020 Melgar map was visually reviewed, but its small legend is insufficiently readable. Historical photographs of information maps for Bogotá Sur and Manizales were identified in an inspection report; the images themselves had not yet been visually reviewed. The Cúcuta map source dates from 2011; its PDF image had not yet been directly reviewed either. No layout was verified as current.
 
-- [Onderzoeksbatch 03](docs/research/priority-03.md): tien volgende locaties, onderscheid tussen bestaande en toekomstige terminals en actualiteitscontrole Buenaventura.
+## Inventory update, 2 January 2027
 
-- [Onderzoeksbatch 04](docs/research/priority-04.md): Aguachica tot Garzón; historische foto's, operationele beschrijvingen en actuele onzekerheid in Arauca.
+Official dispatch data were retrieved live for 2025 and 2026. See [reconciliation and stop links](docs/research/dispatch-reconciliation.md). Both years report the same 51 terminal names; 2026 includes data through 7 April. Three additional candidates (Cartagena Norte, Planeta Rica and Yarumal) bring the inventory to **60**: 5 map sources, 49 partial, 4 search_pending, 2 no_central_terminal.
 
-- [Onderzoeksbatch 05](docs/research/priority-05.md): laatste vijftien kandidaten; Melgar-kaartbron en vier onopgeloste locaties.
+- [Dispatch snapshot](data/dispatch_terminal_snapshot.csv): results by year and original source name.
+- [Dispatch reconciliation](data/dispatch_terminal_matches.csv): all 60 candidates; absence from the snapshot is not evidence of closure.
+- [Stop links and review](data/stop_link_review.csv): comparison with the recorded version of colombia-stops.
 
-Stand na batch 05: alle 57 kandidaten hebben een eerste openbare zoekronde gehad, inclusief vervolgonderzoek voor Arauca en Quibdó. 5 concrete kaartbronnen, 46 terminals met deelinformatie, 4 nog onopgeloste kandidaten en 2 kandidaten zonder bevestigde centrale terminal in bedrijf. De Melgar-kaart uit 2020 is visueel bekeken, maar de kleine legenda is niet voldoende leesbaar. Voor Bogotá Sur en Manizales zijn historische foto's van informatieplattegronden geïdentificeerd in een inspectierapport; de afbeeldingen zelf zijn nog niet visueel beoordeeld. De kaartbron van Cúcuta dateert uit 2011; ook daar is de PDF-afbeelding nog niet rechtstreeks beoordeeld. Geen enkele indeling is als actueel geverifieerd.
-
-## Inventarisactualisatie 2 januari 2027
-
-De officiële dispatchgegevens zijn live opgehaald voor 2025 en 2026. Zie [vergelijking en stopkoppelingen](docs/research/dispatch-reconciliation.md). Beide jaren melden dezelfde 51 terminalnamen; 2026 bevat gegevens tot 7 april. Drie aanvullende kandidaten (Cartagena Norte, Planeta Rica en Yarumal) brengen de inventaris op **60**: 5 kaartbronnen, 49 partial, 4 search_pending, 2 no_central_terminal.
-
-- [Dispatchsnapshot](data/dispatch_terminal_snapshot.csv): resultaten per jaar en oorspronkelijke bronnaam.
-- [Dispatchvergelijking](data/dispatch_terminal_matches.csv): alle 60 kandidaten; afwezigheid uit de snapshot is geen sluitingsbewijs.
-- [Stopkoppelingen en review](data/stop_link_review.csv): vergelijking met de vastgelegde versie van colombia-stops.
-
-De kolom `research_id` is alleen een onderzoeksreferentie. 14 terminal-ID's zijn gekoppeld aan bestaande, passende en als verified gemarkeerde records in colombia-stops; de overige 46 blijven leeg tot verificatie. De gemeente is een kandidaatlocatie, geen geverifieerde coördinaat.
+The `research_id` column is only a research reference. 14 terminal IDs are linked to existing matching records marked verified in colombia-stops; the remaining 46 stay empty until verification. The municipality is a candidate location, not a verified coordinate.
 
 Status:
-- `plan_found`: een concrete tekening geïdentificeerd (eventueel via een zoekindex); leesbaarheid en huidige indeling kunnen nog onbevestigd zijn.
-- `partial`: beschrijvingen of foto's beschikbaar, maar geen bevestigde plattegrond.
-- `search_pending`: verder zoeken; eventuele bron is nog niet geschikt.
-- `no_central_terminal`: betrouwbare bronnen melden dat de onderzochte centrale terminal nog niet in bedrijf is; eventuele afzonderlijke vertrekpunten apart onderzoeken.
+- `plan_found`: a concrete drawing identified (possibly through a search index); legibility and current layout may remain unconfirmed.
+- `partial`: descriptions or photographs available, but no confirmed floor plan.
+- `search_pending`: further searching required; any source is not yet suitable.
+- `no_central_terminal`: reliable sources report that the central terminal under investigation is not yet operating; investigate any separate departure points independently.
 
-`source_confidence` beoordeelt het type bron en de koppeling met de terminal, niet de actualiteit van de plattegrond. `layout_verified=0` betekent dat er nog geen gevalideerde indeling is.
+`source_confidence` assesses source type and linkage to the terminal, not the currency of the floor plan. `layout_verified=0` means that no validated layout is available yet.
 
-## Verificatie kaartbronnen 2 januari 2027
+## Map source verification, 2 January 2027
 
-Zie [kaartreview](docs/research/plan-review.md), [beoordeling per kaart](data/plan_review.csv) en [beschrijvende openbare zones](data/public_zone_candidates.csv). De kaartfoto’s van Bogotá Sur en Manizales zijn visueel bevestigd, maar onvoldoende leesbaar voor digitalisering. Stand vóór vervolgonderzoek: **60 kandidaten: 7 plan_found, 47 partial, 4 search_pending, 2 no_central_terminal**. Vier kaartkandidaten zijn rechtstreeks visueel beoordeeld; drie blijven alleen via indexinformatie bekend. Geen enkele indeling is geverifieerd; geen GTFS-export.
+See [map review](docs/research/plan-review.md), [assessment per map](data/plan_review.csv) and [descriptive public zones](data/public_zone_candidates.csv). The Bogotá Sur and Manizales map photographs were visually confirmed, but insufficiently legible for digitization. Status before follow-up research: **60 candidates: 7 plan_found, 47 partial, 4 search_pending, 2 no_central_terminal**. Four map candidates were directly reviewed visually; three remain known only through index information. No layout verified; no GTFS export.
 
-## Vervolgonderzoek 47 terminals
+## Follow-up research on 47 terminals
 
-De volledige groep van 47 `partial` kandidaten is in één batch opnieuw doorzocht met twee sets van twee zoekopdrachten per terminal en aanvullende gerichte zoekopdrachten voor 18 terminals. Zie [batchverslag](docs/research/remaining-47.md) en [resultaten per terminal](data/remaining_47_review.csv). Cali heeft nu drie rechtstreeks visueel beoordeelde historische bouwlaagtekeningen. Nieuwe stand: **60 kandidaten, 8 plan_found, 46 partial, 4 search_pending, 2 no_central_terminal; 183 bronnen bij die batch**. Geen wijzigingen in stopkoppelingen of layout_verified.
+All 47 `partial` candidates were searched again in one batch using two sets of two queries per terminal and additional targeted queries for 18 terminals. See [batch report](docs/research/remaining-47.md) and [results per terminal](data/remaining_47_review.csv). Cali now has three directly visually reviewed historical floor-level drawings. Updated status: **60 candidates, 8 plan_found, 46 partial, 4 search_pending, 2 no_central_terminal; 183 sources at that batch**. No changes to stop links or layout_verified.
 
-## SECOP-onderzoek 2 januari 2027
+## SECOP research, 2 January 2027
 
-Via officiële datasets zijn vier gerichte zoekopdrachten uitgevoerd: 61 unieke SECOP II-procesrecords en 48 unieke SECOP I-procesrecords. Zie [procesmetadata](data/secop_process_snapshot.csv), [prioriteiten](data/secop_priority_review.csv) en [onderzoeksverslag](docs/research/secop.md). De metadata geven concrete aanknopingspunten voor het opvragen van tekeningen, in het bijzonder Apartadó en Villavicencio; 28 direct benaderde procespagina's gaven HTTP 403 (17 II en 11 I). Geen nieuwe kaart bevestigd. De landelijke status blijft 8 plan_found, 46 partial, 4 search_pending, 2 no_central_terminal en 14 stopkoppelingen; 200 bronverwijzingen, inclusief procesmetadata.
+Four targeted queries were executed using official datasets: 61 unique SECOP II process records and 48 unique SECOP I process records. See [process metadata](data/secop_process_snapshot.csv), [priorities](data/secop_priority_review.csv) and [research report](docs/research/secop.md). The metadata provide concrete leads for requesting drawings, particularly Apartadó and Villavicencio; 28 directly accessed process pages returned HTTP 403 (17 II and 11 I). No new map confirmed. Nationwide status remains 8 plan_found, 46 partial, 4 search_pending, 2 no_central_terminal and 14 stop links; 200 source references, including process metadata.
 
-## Dispatchgegevens actualiseren
+## Refreshing dispatch data
 
-De eerste zoekronde bevatte 57 kandidaten, waaronder 49 terminals uit tabel 20 van een ministerieel rapport uit 2020; per 2 januari zijn er 60. Dit is geen actuele lijst van gehomologeerde terminals.
+The initial search contained 57 candidates, including 49 terminals from Table 20 of a 2020 ministry report; as of 2 January there are 60. This is not a current list of authorized terminals.
 
-Haal de unieke gerapporteerde terminalnamen uit het openbare Socrata-dataset op, voor een zelfgekozen periode (einddatum exclusief):
+Retrieve the unique reported terminal names from the public Socrata dataset for a selected period (end date exclusive):
 
 ```sh
 python scripts/fetch_dispatch_terminals.py --start 2026-01-01 --end 2027-01-01 > dispatch-terminals-2026.csv
 ```
 
-De query geeft de bronnaam, het aantal datasetregels en de eerste en laatste rapportagedatum. Het aantal regels is niet het aantal ritten of passagiers. De uitvoer is een apart onderzoeksbestand en overschrijft de inventaris niet. Controleer aliassen en locatie voordat kandidaten worden gekoppeld. De equivalente gegroepeerde API-query is op 2 januari 2027 succesvol uitgevoerd. Zie de snapshot en documentatie voor de resultaten en de beperkte brondekking.
+The query returns the source name, number of dataset rows and first and last reporting dates. Row counts are not trip or passenger counts. Output is a separate research file and does not overwrite the inventory. Check aliases and locations before linking candidates. The equivalent grouped API query ran successfully on 2 January 2027. See the snapshot and documentation for results and limited source coverage.
 
-## Vervolg
+## Next steps
 
-1. Herhaal de dispatchvergelijking bij bronupdates en verifieer de actuele status van de negen niet-gerapporteerde kandidaten; in het bijzonder Arauca, Necoclí, Quibdó en Turbo.
-2. Vraag eerst actuele, openbare reizigersplattegronden of revisietekeningen op voor de acht kaartkandidaten; controleer daarna de koppeling met colombia-stops.
-3. Verifieer de actuele reizigersindeling en gebruiksrechten.
-4. Digitaliseer alleen bewezen gegevens; registreer onbekende waarden als onbekend.
-5. Valideer de GTFS-structuur en test overstappen voordat gegevens worden gepubliceerd.
+1. Repeat dispatch reconciliation when the source is updated and verify the current status of the nine unreported candidates, particularly Arauca, Necoclí, Quibdó and Turbo.
+2. First request current public passenger floor plans or as-built drawings for the eight map candidates; then check linkage with colombia-stops.
+3. Verify current passenger layout and usage rights.
+4. Digitize only evidence-based data; record unknown values as unknown.
+5. Validate the GTFS structure and test transfers before publishing data.
 
-Dit repository bevat in deze fase geen genereerbare GTFS-feed en geen originele PDF-bestanden.
+At this stage the repository contains no generatable GTFS feed and no original PDF files.
