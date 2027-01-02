@@ -53,7 +53,11 @@ Zie [kaartreview](docs/research/plan-review.md), [beoordeling per kaart](data/pl
 
 ## Vervolgonderzoek 47 terminals
 
-De volledige groep van 47 `partial` kandidaten is in één batch opnieuw doorzocht met twee sets van twee zoekopdrachten per terminal en aanvullende gerichte zoekopdrachten voor 18 terminals. Zie [batchverslag](docs/research/remaining-47.md) en [resultaten per terminal](data/remaining_47_review.csv). Cali heeft nu drie rechtstreeks visueel beoordeelde historische bouwlaagtekeningen. Nieuwe stand: **60 kandidaten, 8 plan_found, 46 partial, 4 search_pending, 2 no_central_terminal; 183 bronnen**. Geen wijzigingen in stopkoppelingen of layout_verified.
+De volledige groep van 47 `partial` kandidaten is in één batch opnieuw doorzocht met twee sets van twee zoekopdrachten per terminal en aanvullende gerichte zoekopdrachten voor 18 terminals. Zie [batchverslag](docs/research/remaining-47.md) en [resultaten per terminal](data/remaining_47_review.csv). Cali heeft nu drie rechtstreeks visueel beoordeelde historische bouwlaagtekeningen. Nieuwe stand: **60 kandidaten, 8 plan_found, 46 partial, 4 search_pending, 2 no_central_terminal; 183 bronnen bij die batch**. Geen wijzigingen in stopkoppelingen of layout_verified.
+
+## SECOP-onderzoek 2 januari 2027
+
+Via officiële datasets zijn vier gerichte zoekopdrachten uitgevoerd: 61 unieke SECOP II-procesrecords en 48 unieke SECOP I-procesrecords. Zie [procesmetadata](data/secop_process_snapshot.csv), [prioriteiten](data/secop_priority_review.csv) en [onderzoeksverslag](docs/research/secop.md). De metadata geven concrete aanknopingspunten voor het opvragen van tekeningen, in het bijzonder Apartadó en Villavicencio; 28 direct benaderde procespagina's gaven HTTP 403 (17 II en 11 I). Geen nieuwe kaart bevestigd. De landelijke status blijft 8 plan_found, 46 partial, 4 search_pending, 2 no_central_terminal en 14 stopkoppelingen; 200 bronverwijzingen, inclusief procesmetadata.
 
 ## Dispatchgegevens actualiseren
 
