@@ -55,6 +55,10 @@ All 47 `partial` candidates were searched again in one batch using two sets of t
 
 Four targeted queries were executed using official datasets: 61 unique SECOP II process records and 48 unique SECOP I process records. See [process metadata](data/secop_process_snapshot.csv), [priorities](data/secop_priority_review.csv) and [research report](docs/research/secop.md). The metadata provide concrete leads for requesting drawings, particularly Apartadó and Villavicencio; 28 directly accessed process pages returned HTTP 403 (17 II and 11 I). No new map confirmed. Nationwide status remains 8 plan_found, 46 partial, 4 search_pending, 2 no_central_terminal and 14 stop links; 200 source references, including process metadata.
 
+## OSM terminal review, 2 January 2027
+
+The private Overpass server was audited against all 60 terminal candidates. See [OSM terminal review](docs/research/osm-terminal-review.md) and [OSM candidate data](data/osm_terminal_review.csv). There are 51 polygon candidates, five point-only candidates and four without a confident main-terminal match. Several existing stop coordinates require review; no stop links, research statuses or layout verification flags were changed. OSM data © OpenStreetMap contributors, [ODbL](https://www.openstreetmap.org/copyright).
+
 ## Refreshing dispatch data
 
 The initial search contained 57 candidates, including 49 terminals from Table 20 of a 2020 ministry report; as of 2 January there are 60. This is not a current list of authorized terminals.
