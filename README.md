@@ -59,6 +59,10 @@ Four targeted queries were executed using official datasets: 61 unique SECOP II 
 
 The private Overpass server was audited against all 60 terminal candidates. See [OSM terminal review](docs/research/osm-terminal-review.md) and [OSM candidate data](data/osm_terminal_review.csv). There are 51 polygon candidates, five point-only candidates and four without a confident main-terminal match. Several existing stop coordinates require review; no stop links, research statuses or layout verification flags were changed. OSM data © OpenStreetMap contributors, [ODbL](https://www.openstreetmap.org/copyright).
 
+## Stop location evidence, 2 January 2027
+
+[Stop location evidence](docs/research/stop-location-evidence.md) and [structured review](data/stop_location_evidence.csv) record five high-confidence location conflicts, one probable location conflict, six additional geometric review flags and three central-terminal identity reviews. The evidence differentiates source coordinates, OSM object centres and nearest mapped polygon boundaries; no Colombia-stops record was changed.
+
 ## Refreshing dispatch data
 
 The initial search contained 57 candidates, including 49 terminals from Table 20 of a 2020 ministry report; as of 2 January there are 60. This is not a current list of authorized terminals.
